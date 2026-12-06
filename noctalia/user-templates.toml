@@ -1,0 +1,25 @@
+
+[theme.templates.user.altcressida]
+input_path = "/home/ozgur/.config/noctalia/templates/Altcressida/altcressida.toml"
+output_path = "/home/ozgur/.config/cressida/themes/custom-noctalia.toml"
+
+[theme.templates.user.steam_simple_dark]
+input_path = "/home/ozgur/.local/share/Steam/millennium/themes/simple-dark-fork/noctalia/colors.css.template"
+output_path = "/home/ozgur/.local/share/Steam/millennium/themes/simple-dark-fork/colors.css"
+enabled = true
+
+# ~/.config/noctalia/config.toml
+[theme.templates.user.nordend]
+input_path  = "templates/nordend"
+output_path = "~/.config/nordend/colors.toml"
+
+
+# User-defined templates
+# Add your custom templates below
+# Example:
+# [templates.myapp]
+# input_path = "~/.config/noctalia/templates/myapp.css"
+# output_path = "~/.config/myapp/theme.css"
+# post_hook = "myapp --reload-theme"
+
+# Remove this section and add your own templates
