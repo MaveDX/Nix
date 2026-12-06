@@ -1,0 +1,6 @@
+[Unit]
+Description=ProtonPlus
+
+[Service]
+Type=oneshot
+ExecStart=/run/current-system/sw/bin/protonplus update all

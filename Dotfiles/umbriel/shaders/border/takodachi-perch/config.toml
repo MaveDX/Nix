@@ -1,0 +1,7 @@
+# Merge into existing tables and append to your include list.
+[include]
+files = ["shaders/border/takodachi-perch/effect.toml"]
+
+[effects]
+border = "takodachi-perch"
+

@@ -1,0 +1,10 @@
+publish = false
+name = "Leaf Ring"
+description = "A ring of theme-palette leaves with sparse blossoms expands from the window centre on open and contracts back to the centre on close."
+tested_on = ["0.1.0 (94ab596)"]
+author = "ozgur"
+license = "MIT"
+notice_files = ["animation/leaf-ring/README.md"]
+uses = ["animation.windows_in", "animation.windows_out"]
+tags = ["nature", "particles", "reveal"]
+

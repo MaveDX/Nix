@@ -64,6 +64,7 @@ environment.systemPackages = with pkgs; [
     mold
     bitwarden-desktop
     epic-games-launcher
+    kdePackages.isoimagewriter
 
     #Secure Boot
     sbctl

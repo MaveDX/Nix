@@ -1,0 +1,5 @@
+[effects.preset.rose-fold]
+kind = "animation"
+shader = "shader.glsl"
+palette = true
+

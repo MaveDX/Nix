@@ -1,0 +1,8 @@
+[Unit]
+Description=Auto Sort Downloaded Music into /mnt/Media/music/Music
+
+[Service]
+Type=oneshot
+# Brief pause to ensure download file writes have fully finished and settled
+ExecStartPre=/run/current-system/sw/bin/sleep 2
+ExecStart=/home/ozgur/.local/bin/sort-music

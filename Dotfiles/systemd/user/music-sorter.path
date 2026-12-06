@@ -1,0 +1,9 @@
+[Unit]
+Description=Watch ~/Downloads for new music files
+
+[Path]
+PathModified=%h/Downloads
+MakeDirectory=true
+
+[Install]
+WantedBy=default.target

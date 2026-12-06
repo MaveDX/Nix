@@ -1,0 +1,11 @@
+[Unit]
+Description=KDE PolicyKit Authentication Agent
+PartOf=graphical-session.target
+After=graphical-session.target
+	
+[Service]
+ExecStart=/nix/store/1zmlya8nin404jsb2wa1d4rxvgpn97p1-polkit-kde-agent-1-6.6.0/libexec/polkit-kde-authentication-agent-1
+BusName=org.kde.polkit-kde-authentication-agent-1
+Slice=background.slice
+TimeoutStopSec=5sec
+Restart=on-failure

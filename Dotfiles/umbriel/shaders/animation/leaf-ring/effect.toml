@@ -1,0 +1,5 @@
+[effects.preset.leaf-ring]
+kind = "animation"
+shader = "shader.glsl"
+palette = true
+

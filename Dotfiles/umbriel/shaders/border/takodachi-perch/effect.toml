@@ -1,0 +1,6 @@
+[effects.preset.takodachi-perch]
+kind = "border"
+shader = "shader.glsl"
+padding = 40
+animated = false
+

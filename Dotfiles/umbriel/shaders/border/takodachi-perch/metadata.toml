@@ -1,0 +1,10 @@
+publish = false
+name = "Takodachi Perch"
+description = "Default window border with a tiny Takodachi mascot perched on the top border near the right edge."
+tested_on = ["0.1.0 (94ab596)"]
+author = "ozgur"
+license = "MIT"
+notice_files = ["border/takodachi-perch/README.md"]
+uses = ["effects.border"]
+tags = ["mascot", "cute", "static"]
+

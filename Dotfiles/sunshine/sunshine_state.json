@@ -1,0 +1,16 @@
+{
+    "username": "Ozgur",
+    "salt": "ThupyBAp2Ka(E-sT",
+    "password": "DCF748BE4C8CDB62EC1EC461E807F97822FDAB4869131FEA85FF0787B2352F4D",
+    "root": {
+        "uniqueid": "9BDAD17E-2874-B101-8E00-71A6B7039B09",
+        "named_devices": [
+            {
+                "name": "Moonlight",
+                "cert": "-----BEGIN CERTIFICATE-----\nMIICvzCCAaegAwIBAgIBADANBgkqhkiG9w0BAQsFADAjMSEwHwYDVQQDDBhOVklE\nSUEgR2FtZVN0cmVhbSBDbGllbnQwHhcNMjYwODAyMTYxNTI1WhcNNDYwNzI4MTYx\nNTI1WjAjMSEwHwYDVQQDDBhOVklESUEgR2FtZVN0cmVhbSBDbGllbnQwggEiMA0G\nCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDQGPJB2AR3X6hmKIB9oPWHIpG23UKJ\nZ0BA6rNofOTsXLfZjjFUo\/W0cUCAr+DijEjvOiAXM4I+p1Fi3fFY7A6zAKNgQjUA\nVkhsNmfHE5vX99uhY1zjmDgt2kwXpFq\/GOfQq+91Td3f8A8\/8hEdsWQ5FX94++x+\nzyBSS2APMI\/xKYmrPRcWpiM5LZOmsXUfz6h18TkvzcAZ4PJRqnXwsmYkc\/+VwL2O\nYhLO2lDIT1sHvSZSRRRCkpQhpL8PIbERde5fPtFVi2jeySBVay8lgWnV3a+FMp8h\n\/\/MbXyrq6FSul58bE6Q7Um9xKk3U\/Jz2ReMYoBBKMDXvEq56KYto1owRAgMBAAEw\nDQYJKoZIhvcNAQELBQADggEBALzQwpM7\/uf++W6p5LJzcaYWgV631eENt3Mn9dRm\nrxJ6VwquXviH0wXGD+dYfXNR58UCy+5XmXswVItsopEmAvPLxdYCd3vPsPCZuMi\/\ntthyTCV4SSTcHuB93+nVLj83cB0tn1CNZz4al97MtmAn2YZg66aLJdlhKqol+9Hg\n5v6LkRCunvL\/FEFcAdRhc2iiUThuH4L07AkzL0jFs+38xs18BKUVp+ON8AEN4UVc\nrCPPvZkXY51Ovx\/LhJhad6BPggDN3Zjb8Eik8LExaHjfh6kKbggaK84O0oO\/sIZz\nwd5wLFgaamTk+CseMMFG0MjWQliWsjfqvNM8Pu\/hOomxsmA=\n-----END CERTIFICATE-----\n",
+                "uuid": "C209364F-28B4-A10B-A306-4E92E64BF9F9",
+                "enabled": "true"
+            }
+        ]
+    }
+}

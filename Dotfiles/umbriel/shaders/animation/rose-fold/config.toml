@@ -1,0 +1,19 @@
+# Merge into existing tables and append to your include list.
+[include]
+files = ["shaders/animation/rose-fold/effect.toml"]
+
+[animation]
+enabled = true
+
+[animation.windows_in]
+enabled = true
+effect = "rose-fold"
+duration_ms = 550
+curve = "ease-out-quad"
+
+[animation.windows_out]
+enabled = true
+effect = "rose-fold"
+duration_ms = 550
+curve = "ease-out-expo"
+

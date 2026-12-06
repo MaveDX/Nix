@@ -1,0 +1,68 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "window_decorations": "server",
+  "default_open_behavior": "new_window",
+  "auto_update": false,
+  "restore_on_startup": "empty_tab",
+  "buffer_line_height": "comfortable",
+  "icon_theme": "Zed (Default)",
+  "cli_default_open_behavior": "existing_window",
+  "proxy": "",
+  "disable_ai": false,
+  "language_models": {
+    "openai_compatible": {
+      
+    },
+    "llama.cpp": {
+      "api_url": "http://100.83.72.56:13305/"
+    }
+  },
+  "project_panel": {
+    "dock": "left"
+  },
+  "outline_panel": {
+    "dock": "left"
+  },
+  "collaboration_panel": {
+    "dock": "left"
+  },
+  "git_panel": {
+    "dock": "left"
+  },
+  "agent_servers": {
+    "claude-acp": {
+      "type": "registry"
+    }
+  },
+  "rounded_selection": false,
+  "buffer_font_family": "Maple Mono NF",
+  "agent": {
+    "dock": "right",
+    "default_model": {
+      "effort": "medium",
+      "provider": "google",
+      "model": "gemini-3.8-flash",
+      "enable_thinking": true
+    },
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "session": {
+    "restore_unsaved_buffers": false,
+    "trust_all_worktrees": true
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false
+  },
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": "Noctalia Dark",
+}
