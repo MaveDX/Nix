@@ -64,7 +64,6 @@ environment.systemPackages = with pkgs; [
     mold
     bitwarden-desktop
     epic-games-launcher
-    inputs.peepers.packages.${pkgs.stdenv.hostPlatform.system}.default
 
     #Secure Boot
     sbctl

@@ -64,13 +64,12 @@
 
     termlrc.url = "github:MaveDX/TermLRC";
 
-    peepers.url = "github:weegs710/peepers";
 
 
 
   };
 
-  outputs = { self, nixpkgs, nvf, nix-index-database, umbriel, antigravity-nix, luciole, peepers, ... }@inputs: {
+  outputs = { self, nixpkgs, nvf, nix-index-database, umbriel, antigravity-nix, luciole, ... }@inputs: {
     # use "nixos", or your hostname as the name of the configuration
     # it's a better practice than "default" shown in the video
     nixosConfigurations.Everdawn = nixpkgs.lib.nixosSystem {
