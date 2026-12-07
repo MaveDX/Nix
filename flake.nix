@@ -51,7 +51,7 @@
 
     wayland-scrollbar.url = "github:MaveDX/Wayland-Scrollbar";
 
-    sonora.url = "github:sonorahq/sonora";
+    sonora.url = "github:sonorahq/sonora/v0.51.1";
 
     antigravity-nix = {
       url = "github:jacopone/antigravity-nix";

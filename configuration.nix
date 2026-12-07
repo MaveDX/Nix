@@ -414,12 +414,12 @@ services.pipewire.extraConfig.pipewire."10-quantum" = {
     extra-substituters = [
       "https://niri-nix.cachix.org"
       "https://noctalia.cachix.org"
-      "https://peepers.cachix.org"
+      "https://sonora.cachix.org"
     ];
     trusted-public-keys = [
       "niri-nix.cachix.org-1:SvFtqpDcf7Sm1SMJdby1/+Y+6f3Yt3/3PMcSTKPJNJ0="
       "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
-      "peepers.cachix.org-1:rP90IXXdICg4J7eVWuddscdW8QCobU/a945JKWcxWF8="
+      "sonora.cachix.org-1:qbPeDsvZPbwUWHpQS5Oe0bjz5oHAVscHem+MCzwrc9Q="
     ];
   };
 
