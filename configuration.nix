@@ -42,6 +42,8 @@
 
   boot = {
 
+    supportedFilesystems.ntfs = true;
+
     plymouth = {
       enable = true;
       #themePackages = [ pkgs.catppuccin-plymouth ];
