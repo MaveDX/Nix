@@ -5,7 +5,6 @@
 environment.systemPackages = with pkgs; [
     fastfetch
     python314Packages.pip
-    neovim
     protonplus
     inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
     git
@@ -37,9 +36,7 @@ environment.systemPackages = with pkgs; [
     qimgv
     krita
     bibata-cursors
-    heroic
     mangojuice
-    nix-init
     vivaldi
     distrobox
     rnnoise-plugin
@@ -49,7 +46,6 @@ environment.systemPackages = with pkgs; [
     zip
     socat
     github-cli
-    nix-ld
     pcsx2
     jq
     wlr-randr
@@ -58,13 +54,13 @@ environment.systemPackages = with pkgs; [
     inputs.termlrc.packages.${system}.default
     rsgain
     ddcutil
-    google-antigravity-ide
-    google-antigravity
     gcc
     mold
-    bitwarden-desktop
     epic-games-launcher
     efibootmgr
+    kitty
+    rio
+    python314Packages.hueble
 
     #Secure Boot
     sbctl

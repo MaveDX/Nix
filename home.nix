@@ -121,29 +121,44 @@
     XCURSOR_SIZE = "24";
   };
 
+# OG Discord
+#  programs.nixcord = {
+#  enable = true;
+#  discord.vencord.enable = true;
+#  config = {
+#
+#    useQuickCss = true;
 
-  programs.nixcord = {
+#    enabledThemes = [
+#       #"discord-system24.css"
+#      ];
+
+#    themeLinks = [
+#      # "https://example.com/theme.css"
+#    ];
+#    plugins = {
+#      silentTyping.enable = true;
+#      ClearURLs.enable = true;
+#      volumeBooster.enable = true;
+
+#    };
+#  };
+
+#};
+
+# Discord Phoenix
+programs.nixcord = {
   enable = true;
-  discord.vencord.enable = true;
-  config = {
-
-    useQuickCss = true;
-
-    enabledThemes = [
-        #"discord-system24.css"
-      ];
-
-    themeLinks = [
-      # "https://example.com/theme.css"
-    ];
-    plugins = {
-      silentTyping.enable = true;
-      ClearURLs.enable = true;
-      volumeBooster.enable = true;
-
-    };
+  discord.phoenix = {
+    enable = true;
+    clientMod = "sunbird";
   };
-
+  config.plugins.sunbird = {
+    call-timer.enable = true;
+    silent-typing.enable = true;
+    clear-urls.enable = true;
+    desktop-themes.enable = true;
+  };
 };
 
 

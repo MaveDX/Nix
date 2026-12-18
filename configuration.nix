@@ -56,7 +56,6 @@
     #initrd.verbose = false;
     kernelParams = [
       "quiet"
-      #"splash"
       "boot.shell_on_fail"
       "udev.log_level=3"
       "systemd.show_status=auto"
@@ -143,8 +142,8 @@
 
   services.udev = {
     extraRules = ''
-  KERNEL=="uinput", MODE="0660", GROUP="input"
-'';
+      KERNEL=="uinput", MODE="0660", GROUP="input"
+      '';
     packages = with pkgs; [
     qmk
     qmk-udev-rules # the only relevant
@@ -184,7 +183,7 @@ services.pipewire = {
 
  };
 
-  services.pipewire.extraLadspaPackages = [ pkgs.rnnoise-plugin ];
+services.pipewire.extraLadspaPackages = [ pkgs.rnnoise-plugin ];
 
 services.pipewire.extraConfig.pipewire."00-ladspa-path" = {
   "context.properties" = {
@@ -245,7 +244,17 @@ services.pipewire.extraConfig.pipewire."10-quantum" = {
     enable32Bit = true;
   };
 
-  hardware.bluetooth.enable = true;
+  hardware.bluetooth = {
+    enable = true;
+    powerOnBoot = true;
+    settings = {
+      General = {
+        Experimental = true;
+        JustWorksRepairing = "always";
+        Privacy = "off";
+      };
+    };
+  };
 
   hardware.opentabletdriver.enable = true;
 
@@ -265,7 +274,7 @@ services.pipewire.extraConfig.pipewire."10-quantum" = {
 
   steam = {
     enable = true;
-    package = pkgs.millennium-steam;
+    package = pkgs.steamWithMillennium;
     extraPackages = with pkgs; [ ];
   };
 
@@ -309,62 +318,6 @@ services.pipewire.extraConfig.pipewire."10-quantum" = {
   luciole = {
     enable = true;
   };
-
-  nvf = {
-    enable = true;
-    settings = {
-      vim.theme.enable = true;
-      vim.theme.name = "oxocarbon";
-      vim.theme.style = "dark";
-      vim.theme.transparent = true;
-
-      vim.statusline.lualine.enable = true;
-      vim.telescope.enable = true;
-      vim.autocomplete.nvim-cmp.enable = true;
-      vim.clipboard.enable = true;
-      vim.formatter.conform-nvim.enable = true;
-      vim.clipboard.providers.wl-copy.enable = true;
-      vim.clipboard.providers.wl-copy.package = pkgs.wl-clipboard;
-      vim.dashboard.dashboard-nvim.enable = true;
-      vim.tabline.nvimBufferline.enable = true;
-      vim.utility.snacks-nvim.enable = true;
-      vim.autopairs.nvim-autopairs.enable = true;
-      vim.binds.whichKey.enable = true;
-      #vim.visuals.cursorline.enable = true;
-      vim.ui.fastaction.enable = true;
-      vim.languages.enableTreesitter = true;
-      vim.treesitter.indent.enable = true;
-
-      vim.lsp.enable = true;
-
-      vim.languages.nix = {
-        enable = true;
-        extraDiagnostics = {
-                enable = true;
-                types = ["statix" "deadnix"];
-                                };
-                        };
-      vim.languages.rust.enable = true;
-      vim.languages.python.enable = true;
-
-      vim.options = {
-  # These control the behavior of the "Enter" key and spacing
-        autoindent = true;   # Copy indent from current line when starting a new line
-        smartindent = true;  # Insert indents automatically based on syntax (e.g., after '{')
-        shiftwidth = 2;      # Number of spaces to use for each step of indent
-        tabstop = 2;         # Number of spaces that a <Tab> counts for
-        expandtab = true;    # Use spaces instead of tabs
-        };
-
-      vim.maps = {
-        normal."<C-a>" = {
-        action = "ggVG";
-        desc = "Select all text";
-
-          };
-        };
-      };
-    };
 
   };
 
@@ -417,6 +370,7 @@ services.pipewire.extraConfig.pipewire."10-quantum" = {
       "https://niri-nix.cachix.org"
       "https://noctalia.cachix.org"
       "https://sonora.cachix.org"
+
     ];
     trusted-public-keys = [
       "niri-nix.cachix.org-1:SvFtqpDcf7Sm1SMJdby1/+Y+6f3Yt3/3PMcSTKPJNJ0="
@@ -461,7 +415,6 @@ home-manager = {
   };
   users.groups.greeter = {};
 
-
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
 
@@ -478,8 +431,8 @@ home-manager = {
   environment.sessionVariables = {
   	EDITOR = "zeditor";
   	VISUAL = "zeditor";
-  	SUDO_EDITOR = "nvim";
-    TERMINAL = "ghostty";
+  	SUDO_EDITOR = "zeditor";
+    TERMINAL = "rio";
     PROTON_MLFG_UPGRADE = "1";
     NIXOS_OZONE_WL = "1";
     PROTON_NO_WM_DECORATIONS = "1";
