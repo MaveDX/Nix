@@ -158,6 +158,7 @@ programs.nixcord = {
     silent-typing.enable = true;
     clear-urls.enable = true;
     desktop-themes.enable = true;
+    native-titlebar.enable = true;
   };
 };
 
