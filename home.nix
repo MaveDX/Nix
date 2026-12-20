@@ -11,6 +11,7 @@
     inputs.wayland-scrollbar.homeManagerModules.default
     ./dotfiles.nix
     ./hue-noctalia.nix
+    ./browser-startpage.nix
   ];
 
   # This value determines the Home Manager release that your configuration is

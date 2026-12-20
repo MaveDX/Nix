@@ -10,12 +10,33 @@ let
   # Rendered output file written by Noctalia from templates/Hue/hue-color.txt
   colorFile = "${configDir}/hue-sync/hue-color.txt";
 
-  # Optional: swap to pkgs.python3.withPackages once bleak/openrgb/HueBLE
-  # are packaged in your flake/nixpkgs, then use "${huePython}/bin/python".
-  venvPython = "${configDir}/hue-sync/venv/bin/python";
+  hueBlePkg = pkgs.python3Packages.buildPythonPackage {
+    pname = "HueBLE";
+    version = "2.4.1";
+    pyproject = true;
+    src = pkgs.fetchurl {
+      url = "https://files.pythonhosted.org/packages/source/h/hueble/hueble-2.4.1.tar.gz";
+      # Replace after the first `rebuild` prints the `got: sha256-...` hash.
+      hash = "sha256-d9R8J0yx3i0HuwAkMkw+gztxdomrYi5Tb+TT8wthOVM=";
+    };
+    build-system = with pkgs.python3Packages; [ setuptools ];
+    dependencies = with pkgs.python3Packages; [
+      bleak
+      bleak-retry-connector
+      construct
+    ];
+    doCheck = false;
+  };
+
+
+  huePython = pkgs.python3.withPackages (ps: [
+    ps.bleak
+    ps.openrgb-python
+    hueBlePkg
+  ]);
 
   hueDaemonScript = pkgs.writeText "hue-daemon.py" ''
-    #!${pkgs.python3}/bin/python3
+    #!${huePython}/bin/python3
     import asyncio
     import colorsys
     import os
@@ -204,7 +225,7 @@ in
     };
     Service = {
       Type = "simple";
-      ExecStart = "${venvPython} ${configDir}/hue-sync/hue-daemon.py";
+      ExecStart = "${huePython}/bin/python ${configDir}/hue-sync/hue-daemon.py";
       Restart = "always";
       RestartSec = 3;
     };
