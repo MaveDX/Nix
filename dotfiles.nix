@@ -2,7 +2,6 @@
 let
   dotfiles = "${config.xdg.configHome}/nixos/Dotfiles";
   dirs = [
-    "fish"
     "noctalia"
     "sonora"
     "sunshine"

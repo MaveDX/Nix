@@ -57,12 +57,12 @@ in
       ];
 
       const DEFAULTS = {
-        wallpaperUrl:'', wallpaperOpacity:18, wallpaperFit:'cover',
+        wallpaperUrl:''', wallpaperOpacity:18, wallpaperFit:'cover',
         accentColor:'#333333', clockColor:'#e8e8e0', linkColor:'#888888', cardBg:'#252525',
         clockSize:54, fontSize:12, titleSize:12, cardWidth:155, cardPadding:10, linkSpacing:2,
         showGreeting:'1', showDate:'1', vOffset:20,
         showWeather:'1', showServer:'1', serverLabel:'Server',
-        engine:'https://duckduckgo.com/?q=', customEngine:'', searchTarget:'_blank', linkTarget:'_blank',
+        engine:'https://duckduckgo.com/?q=', customEngine:''', searchTarget:'_blank', linkTarget:'_blank',
         weatherLoc:'Farnham, UK', lat:'51.2146', lng:'-0.7983', units:'celsius',
         categories: DEFAULT_CATS,
         clockFormat:'24', dateFormat:'full', searchBangs:'1', version:VERSION,
@@ -132,14 +132,14 @@ in
         if (S.clockFormat === '12') {
           const h12 = h24 % 12 || 12;
           const ampm = h24 >= 12 ? 'PM' : 'AM';
-          clk.textContent = `${pad(h12)}:${pad(m)}:${pad(s)} ${ampm}`;
+          clk.textContent = `''${pad(h12)}:''${pad(m)}:''${pad(s)} ''${ampm}`;
         } else {
-          clk.textContent = `${pad(h24)}:${pad(m)}:${pad(s)}`;
+          clk.textContent = `''${pad(h24)}:''${pad(m)}:''${pad(s)}`;
         }
 
         const greet = document.getElementById('greeting');
         greet.textContent = h24 < 5 ? 'Good night...' : h24 < 12 ? 'Good morning...' : h24 < 17 ? 'Good afternoon...' : h24 < 21 ? 'Good evening...' : 'Good night...';
-        greet.style.display = S.showGreeting === '0' ? 'none' : '';
+        greet.style.display = S.showGreeting === '0' ? 'none' : ''';
 
         const dl = document.getElementById('dateline');
         const daysFull = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
@@ -149,13 +149,13 @@ in
 
         const fmt = S.dateFormat || 'full';
         if (fmt === 'iso') {
-          dl.textContent = `${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
+          dl.textContent = `''${now.getFullYear()}-''${pad(now.getMonth()+1)}-''${pad(now.getDate())}`;
         } else if (fmt === 'short') {
-          dl.textContent = `${daysShort[now.getDay()]}, ${pad(now.getDate())} ${monthsShort[now.getMonth()]} ${now.getFullYear()}`;
+          dl.textContent = `''${daysShort[now.getDay()]}, ''${pad(now.getDate())} ''${monthsShort[now.getMonth()]} ''${now.getFullYear()}`;
         } else {
-          dl.textContent = `${daysFull[now.getDay()]}, ${monthsFull[now.getMonth()]} ${now.getDate()}, ${now.getFullYear()}`;
+          dl.textContent = `''${daysFull[now.getDay()]}, ''${monthsFull[now.getMonth()]} ''${now.getDate()}, ''${now.getFullYear()}`;
         }
-        dl.style.display = S.showDate === '0' ? 'none' : '';
+        dl.style.display = S.showDate === '0' ? 'none' : ''';
       }
       tick(); setInterval(tick, 1000);
 
@@ -168,7 +168,7 @@ in
             if (bangMatch && BANGS[bangMatch[1]]) {
               const query = raw.slice(bangMatch[0].length);
               window.open(BANGS[bangMatch[1]] + encodeURIComponent(query), S.searchTarget || '_blank');
-              searchEl.value = '';
+              searchEl.value = ''';
               return;
             }
           }
@@ -181,10 +181,10 @@ in
             const base = S.engine === 'custom' ? S.customEngine : S.engine;
             window.open(base + encodeURIComponent(raw), S.searchTarget || '_blank');
           }
-          searchEl.value = '';
+          searchEl.value = ''';
         }
         if (e.key === 'Escape') {
-          if (searchEl.value) { searchEl.value = ''; }
+          if (searchEl.value) { searchEl.value = '''; }
           else { closeSettings(true); closeHelp(); }
         }
       });
@@ -207,7 +207,7 @@ in
 
       function renderLinks() {
         const grid = document.getElementById('links-grid');
-        grid.innerHTML = '';
+        grid.innerHTML = ''';
         const w = (S.cardWidth || 155) + 'px';
         const p = (S.cardPadding || 10) + 'px';
         const fs = (S.fontSize || 12) + 'px';
@@ -217,10 +217,10 @@ in
         S.categories.forEach((cat, ci) => {
           const card = document.createElement('div');
           card.className = 'cat-card';
-          card.style.cssText = `width:${w};padding:${p};background:${S.cardBg||'#252525'};animation-delay:${ci*0.05}s;`;
-          let html = `<div class="cat-title" style="font-size:${ts};">${esc(cat.name)}</div>`;
+          card.style.cssText = `width:''${w};padding:''${p};background:''${S.cardBg||'#252525'};animation-delay:''${ci*0.05}s;`;
+          let html = `<div class="cat-title" style="font-size:''${ts};">''${esc(cat.name)}</div>`;
           (cat.links || []).forEach(l => {
-            html += `<a href="${esc(safeUrl(l.url))}" target="${esc(S.linkTarget||'_blank')}" title="${esc(l.url)}" style="font-size:${fs};padding-top:${ls};padding-bottom:${ls};color:${S.linkColor||'#888888'};">${esc(l.name)}</a>`;
+            html += `<a href="''${esc(safeUrl(l.url))}" target="''${esc(S.linkTarget||'_blank')}" title="''${esc(l.url)}" style="font-size:''${fs};padding-top:''${ls};padding-bottom:''${ls};color:''${S.linkColor||'#888888'};">''${esc(l.name)}</a>`;
           });
           card.innerHTML = html;
           grid.appendChild(card);
@@ -230,13 +230,13 @@ in
       function applyAppearance() {
         const wp = document.getElementById('wallpaper');
         if (S.wallpaperUrl) {
-          wp.style.backgroundImage = `url('${S.wallpaperUrl}')`;
+          wp.style.backgroundImage = `url("''${S.wallpaperUrl}")`;
           wp.style.opacity = (S.wallpaperOpacity || 18) / 100;
           const fit = S.wallpaperFit || 'cover';
           wp.style.backgroundSize = fit === 'center' ? 'auto' : fit;
           wp.style.backgroundPosition = 'center';
         } else {
-          wp.style.backgroundImage = '';
+          wp.style.backgroundImage = ''';
           wp.style.opacity = 0;
         }
 
@@ -250,9 +250,9 @@ in
 
         updateVOffset();
 
-        document.getElementById('weather-wrap').style.display = S.showWeather === '0' ? 'none' : '';
+        document.getElementById('weather-wrap').style.display = S.showWeather === '0' ? 'none' : ''';
         const sw = document.getElementById('server-widget-wrap');
-        sw.innerHTML = S.showServer === '0' ? '' : `<div class="server-widget"><div class="srv-head"><span class="dot"></span>${esc(S.serverLabel||'Server')}</div><div class="srv-stats">LOAD — · RAM —</div></div>`;
+        sw.innerHTML = S.showServer === '0' ? ''' : `<div class="server-widget"><div class="srv-head"><span class="dot"></span>''${esc(S.serverLabel||'Server')}</div><div class="srv-stats">LOAD — · RAM —</div></div>`;
       }
 
       function updateVOffset() {
@@ -271,7 +271,7 @@ in
         const loc = ov.loc || S.weatherLoc || 'Farnham, UK';
 
         try {
-          const r = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lng}&current_weather=true&temperature_unit=${unit}`);
+          const r = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=''${lat}&longitude=''${lng}&current_weather=true&temperature_unit=''${unit}`);
           if (!r.ok) throw new Error('weather fetch failed');
           const d = await r.json();
           const temp = Math.round(d.current_weather.temperature);
@@ -301,8 +301,8 @@ in
 
       function renderWeatherWidget() {
         const wrap = document.getElementById('weather-wrap');
-        if (S.showWeather === '0') { wrap.innerHTML = ''; return; }
-        wrap.innerHTML = `<div class="weather-widget"><div class="temp" id="w-temp">— °C</div><div class="desc" id="w-desc">loading...</div><div class="loc" id="w-loc">${esc(S.weatherLoc||'Farnham, UK')}</div><div class="updated" id="w-updated"></div></div>`;
+        if (S.showWeather === '0') { wrap.innerHTML = '''; return; }
+        wrap.innerHTML = `<div class="weather-widget"><div class="temp" id="w-temp">— °C</div><div class="desc" id="w-desc">loading...</div><div class="loc" id="w-loc">''${esc(S.weatherLoc||'Farnham, UK')}</div><div class="updated" id="w-updated"></div></div>`;
       }
 
       let snap = null;
@@ -352,12 +352,12 @@ in
       });
 
       const set = (id, val) => { const el = document.getElementById(id); if (el) el.value = val; };
-      const get = id => { const el = document.getElementById(id); return el ? el.value : ''; };
+      const get = id => { const el = document.getElementById(id); return el ? el.value : '''; };
 
       function makeSwatches(containerId, presets, colorInputId, cssVarOrFn) {
         const wrap = document.getElementById(containerId);
         if (!wrap) return;
-        wrap.innerHTML = '';
+        wrap.innerHTML = ''';
         presets.forEach(color => {
           const s = document.createElement('div');
           s.className = 'swatch';
@@ -377,12 +377,12 @@ in
       function updateWpPreview() {
         const url = get('s-wallpaper-url');
         const p = document.getElementById('wp-preview');
-        if (url) { p.style.backgroundImage = `url('${url}')`; p.textContent = ''; }
-        else { p.style.backgroundImage = ''; p.textContent = 'no wallpaper set'; }
+        if (url) { p.style.backgroundImage = `url("''${url}")`; p.textContent = '''; }
+        else { p.style.backgroundImage = '''; p.textContent = 'no wallpaper set'; }
       }
 
       function populateSettings() {
-        set('s-wallpaper-url', S.wallpaperUrl || '');
+        set('s-wallpaper-url', S.wallpaperUrl || ''');
         document.getElementById('s-wp-opacity').value = S.wallpaperOpacity || 18;
         document.getElementById('s-wp-opacity-val').textContent = (S.wallpaperOpacity || 18) + '%';
         set('s-wp-fit', S.wallpaperFit || 'cover');
@@ -419,7 +419,7 @@ in
 
         const eng = S.engine === 'custom' ? 'custom' : (S.engine || 'https://duckduckgo.com/?q=');
         set('s-engine', eng);
-        set('s-custom-engine', S.customEngine || '');
+        set('s-custom-engine', S.customEngine || ''');
         document.getElementById('s-custom-engine-row').style.display = eng === 'custom' ? 'flex' : 'none';
         set('s-search-bangs', S.searchBangs || '1');
 
@@ -487,9 +487,9 @@ in
       document.getElementById('s-link-color').oninput = function() { document.querySelectorAll('.cat-card a').forEach(a => a.style.color = this.value); };
       document.getElementById('s-card-bg').oninput = function() { document.querySelectorAll('.cat-card').forEach(c => c.style.background = this.value); };
       document.getElementById('s-engine').onchange = function() { document.getElementById('s-custom-engine-row').style.display = this.value === 'custom' ? 'flex' : 'none'; };
-      document.getElementById('s-show-greeting').onchange = function() { document.getElementById('greeting').style.display = this.value === '0' ? 'none' : ''; };
-      document.getElementById('s-show-date').onchange = function() { document.getElementById('dateline').style.display = this.value === '0' ? 'none' : ''; };
-      document.getElementById('s-show-weather').onchange = function() { document.getElementById('weather-wrap').style.display = this.value === '0' ? 'none' : ''; };
+      document.getElementById('s-show-greeting').onchange = function() { document.getElementById('greeting').style.display = this.value === '0' ? 'none' : '''; };
+      document.getElementById('s-show-date').onchange = function() { document.getElementById('dateline').style.display = this.value === '0' ? 'none' : '''; };
+      document.getElementById('s-show-weather').onchange = function() { document.getElementById('weather-wrap').style.display = this.value === '0' ? 'none' : '''; };
 
       function removeLink(ci, li) { S.categories[ci].links.splice(li, 1); renderCatList(); renderLinks(); }
       function removeCat(ci) { if (confirm('Delete "' + S.categories[ci].name + '"?')) { S.categories.splice(ci, 1); renderCatList(); renderLinks(); } }
@@ -507,9 +507,9 @@ in
       function startEditLink(ci, li) {
         const cat = S.categories[ci];
         const link = cat.links[li];
-        const row = document.getElementById(`link-row-${ci}-${li}`);
+        const row = document.getElementById(`link-row-''${ci}-''${li}`);
         if (!row) return;
-        row.innerHTML = '';
+        row.innerHTML = ''';
         row.className = 'add-link-row';
 
         const nameIn = document.createElement('input');
@@ -551,7 +551,7 @@ in
 
       function renderCatList() {
         const list = document.getElementById('s-cat-list');
-        list.innerHTML = '';
+        list.innerHTML = ''';
         S.categories.forEach((cat, ci) => {
           const item = document.createElement('div');
           item.className = 'cat-item';
@@ -589,7 +589,7 @@ in
             (cat.links || []).forEach((l, li) => {
               const row = document.createElement('div');
               row.className = 'link-item';
-              row.id = `link-row-${ci}-${li}`;
+              row.id = `link-row-''${ci}-''${li}`;
               const nm = document.createElement('span');
               nm.className = 'link-item-name'; nm.title = l.url; nm.textContent = l.name;
               const ur = document.createElement('span');
@@ -634,7 +634,7 @@ in
         const name = document.getElementById('new-cat-name').value.trim();
         if (!name) return;
         S.categories.push({ id: name.toLowerCase().replace(/\s+/g, '-'), name, links: [] });
-        document.getElementById('new-cat-name').value = '';
+        document.getElementById('new-cat-name').value = ''';
         renderCatList();
         renderLinks();
       };

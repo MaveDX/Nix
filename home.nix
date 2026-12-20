@@ -12,6 +12,7 @@
     ./dotfiles.nix
     ./hue-noctalia.nix
     ./browser-startpage.nix
+    ./rio.nix
   ];
 
   # This value determines the Home Manager release that your configuration is
@@ -22,31 +23,6 @@
   # want to update the value, then make sure to first check the Home Manager
   # release notes.
   home.stateVersion = "25.11"; # Please read the comment before changing.
-
-  programs.ghostty = {
-    enable = true;
-
-    enableBashIntegration = true;
-    enableFishIntegration = true;
-
-    settings = {
-      background-opacity = 0.9;
-      background-blur = true;
-      font-family = "Maple Mono NF";
-      font-size = 12;
-      window-width = 500;
-      window-height = 700;
-      scrollback-limit = 15000;
-      mouse-scroll-multiplier = 3;
-      window-padding-x = 10;
-      window-padding-y = 10;
-      macos-titlebar-style = "hidden";
-      cursor-style = "bar";
-      confirm-close-surface = false;
-      quit-after-last-window-closed = false;
-      theme = "noctalia";
-    };
-  };
 
   services.waylandScrollbar = {
     enable = true;

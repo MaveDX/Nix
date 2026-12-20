@@ -270,7 +270,31 @@ services.pipewire.extraConfig.pipewire."10-quantum" = {
     enable = true;
     };
 
-  fish.enable = true;
+  fish = {
+    enable = true;
+
+    shellAliases = {
+      clean   = "nh clean all";
+      edit    = "zeditor ~/.config/nixos/";
+      nfu     = "nix flake update";
+      perish  = "pkill -9";
+      rebuild = "nh os switch /home/ozgur/.config/nixos";
+      update  = "nh os switch --update";
+    };
+
+    interactiveShellInit = ''
+         set -g fish_greeting
+         set -g fish_cursor_insert line
+
+         function nixcommit --description 'commit and push nixos config'
+           git -C ~/.config/nixos add -A
+           and git -C ~/.config/nixos commit -m "Update NixOS config ("(date +"%d/%m/%Y %H:%M")")"
+           and git -C ~/.config/nixos push $argv
+         end
+
+         fastfetch
+       '';
+  };
 
   steam = {
     enable = true;
