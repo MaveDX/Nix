@@ -7,6 +7,10 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "edit_predictions": {
+    "allow_data_collection": "no"
+  },
+  "show_edit_predictions": true,
   "window_decorations": "server",
   "default_open_behavior": "new_window",
   "auto_update": false,

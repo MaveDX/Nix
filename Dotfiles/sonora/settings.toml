@@ -1,0 +1,75 @@
+# Sonora keeps only the settings that differ from their defaults here.
+# See full configuration docs: https://sonorahq.org/docs/settings
+
+# Language, the first screen and how Sonora sits on the desktop
+[general]
+font = "Nebula Sans"
+close_to_tray = false
+tray_icon = false
+
+# Theme, icons and the shape of the interface
+[appearance]
+theme = "noctalia"
+ambient = false
+ambient_motion = false
+icons = "remix"
+rounding = "square"
+fullscreen_controls_autohide = "always-shown"
+
+# The window frame and its controls
+[window]
+transparency = 0.0
+
+# The player bar
+[player_bar]
+time_left = true
+
+# The visualizer
+[visualizer]
+absolute = true
+
+# How tracks play
+[playback]
+normalisation = true
+skip_ai_music = true
+stream_quality = "lossless"
+
+# The sound device and how it is opened
+[output]
+rate = 48000
+buffer = 1024
+
+# Where lyrics come from and how they show
+[lyrics]
+enabled = false
+sources = ["Jellyfin", "Local", "Plex", "Spotify", "Subsonic"]
+priority = [
+    "Local",
+    "Spotify",
+    "Apple Music",
+    "LrcLib",
+    "Musixmatch",
+    "Subsonic",
+    "YouTube Music",
+    "Kugou",
+    "NetEase",
+]
+karaoke = false
+blur = false
+
+# The Discord status
+[discord]
+name = "title"
+sonora_button = false
+
+# Scrobbling to Last.fm, ListenBrainz and the rest
+[scrobbling]
+off = ["listenbrainz"]
+
+# What every slot of the title bar, the sidebar and the player bar holds
+[panels]
+library = ["songs", "albums", "artists", "playlists", "radio"]
+player = ["lyrics", "queue"]
+sidebar = ["home", "search", "settings"]
+title-end = []
+title-start = ["back", "forward", "refresh"]

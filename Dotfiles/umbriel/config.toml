@@ -17,7 +17,7 @@ files = [
 ]
 
 [general]
-autostart = ["noctalia", "cressida", "steam", "sonora", "ghostty -e termlrc"]
+autostart = ["noctalia", "discord-phoenix", "steam", "sonora", "rio -e termlrc"]
 # mod_key = "Super"            # Mod in keybinds; defaults to Super (Alt when nested)
 xwayland = true                # requires restart to change
 xwayland_native_resolution = true
@@ -55,6 +55,7 @@ border_width = 1               # 0-100
 outer_border_width = 0        # 0-100
 corner_radius = 0             # 0-500
 drag_opacity = 0.5
+
 
 # border_focused = "#7AA3FFFF"
 # border_unfocused = "#292933FF"
@@ -236,7 +237,7 @@ mode = "2560x1440@165"
 position = [0, 0]
 vrr = "fullscreen"            # "disabled" (default), "always", or "fullscreen"
 enabled = true                # false powers the monitor off and removes it from the desktop
-direct_scanout = false
+direct_scanout = true
 bit_depth = 10
 # Dynamic workspaces are the default; use a count or name list for static workspaces.
 # workspaces = 5
@@ -244,7 +245,7 @@ bit_depth = 10
 [output."HDMI-A-2"]
 mode = "1920x1080@60"
 position = [2560, 360]
-direct_scanout = false
+direct_scanout = true
 bit_depth = 10
 enabled = true
 
@@ -314,11 +315,13 @@ follows_mouse_max_scroll = 0
 # Keybinds (see docs/user/keybinds.md) --------------------------------------
 
 [keybinds]
-"Mod+Return" = "spawn ghostty"
+"Mod+Return" = "spawn rio"
 "Mod+E" = "spawn luciole"
 "Mod+B" = "spawn firefox"
 "Mod+P" = "spawn firefox --private-window"
 "Mod+G" = "spawn bitwarden"
+
+"Mod+Alt+Return" = "spawn zeditor -n ~/.config/nixos"
 
 "Mod+A" = "window-focus-left"
 "Mod+D" = "window-focus-right"
@@ -329,12 +332,12 @@ follows_mouse_max_scroll = 0
 "Mod" = "overview-toggle"
 "Mod+C" = "window-move-to-output-next"
 "Mod+S" =  "output-focus-next"
+"Mod+Alt+C" = "workspace-swap-active-output-next"
 
 "Mod+F" = "window-toggle-maximize"
 "Mod+Shift+F" = "window-toggle-fullscreen"
 
-"Mod+Escape" = "spawn ghostty -e btop"
-"Mod+Shift+E" = "spawn ghostty -e yazi"
+"Mod+Escape" = "spawn rio -e btop"
 
 "Mod+Ctrl+W" = "spawn noctalia msg panel-toggle wallpaper"
 "Mod+Shift+S" = "spawn noctalia msg screenshot-region"
@@ -363,10 +366,7 @@ follows_mouse_max_scroll = 0
 # Output, workspace, and window movement actions.
 "Mod+Z" = "workspace-next"
 "Mod+X" = "workspace-previous"
-# "Mod+Minus" = "window-modify-width:-0.1"
-# "Mod+C" = "window-center"
 "Mod+Shift+T" = "workspace-set-layout toggle"
-"Mod+Alt+C" = "workspace-toggle-show-desktop"
 
 # Window and layer rules (see docs/user/rules.md) ---------------------------
 [[window_rule]]

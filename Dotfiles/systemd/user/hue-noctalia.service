@@ -1,0 +1,12 @@
+[Unit]
+Description=Persistent Philips Hue BLE sync daemon for Noctalia
+After=graphical-session.target bluetooth.target
+
+[Service]
+Type=simple
+ExecStart=%h/.config/hue-sync/venv/bin/python %h/.config/hue-sync/hue-daemon.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=default.target

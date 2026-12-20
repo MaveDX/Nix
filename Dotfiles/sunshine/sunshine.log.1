@@ -1,313 +1,712 @@
-[2026-12-05 16:55:33.543]: Info: Sunshine version: 2026.914.233613 commit: refs/tags/v2026.914.233613
-[2026-12-05 16:55:33.543]: Info: Package Publisher: nixpkgs
-[2026-12-05 16:55:33.543]: Info: Publisher Website: https://nixos.org
-[2026-12-05 16:55:33.543]: Info: Get support: https://github.com/NixOS/nixpkgs/issues
-[2026-12-05 16:55:33.543]: Info: config: 'capture' = wlr
-[2026-12-05 16:55:33.543]: Info: config: 'min_threads' = 4
-[2026-12-05 16:55:33.543]: Info: config: 'output_name' = HDMI-A-2
-[2026-12-05 16:55:33.553]: Info: [wayland] Found display [wayland-0]
-[2026-12-05 16:55:33.553]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
-[2026-12-05 16:55:33.553]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
-[2026-12-05 16:55:33.553]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
-[2026-12-05 16:55:33.553]: Info: [wayland] Found interface: wl_output(58) version 4
-[2026-12-05 16:55:33.553]: Info: [wayland] Found interface: wl_output(59) version 4
-[2026-12-05 16:55:33.553]: Info: [wayland] Resolution: 2560x1440
-[2026-12-05 16:55:33.553]: Info: [wayland] Resolution: 1920x1080
-[2026-12-05 16:55:33.553]: Info: [wayland] Name: DP-1
-[2026-12-05 16:55:33.553]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
-[2026-12-05 16:55:33.553]: Info: [wayland] Offset: 0x0
-[2026-12-05 16:55:33.553]: Info: [wayland] Logical size: 2560x1440
-[2026-12-05 16:55:33.553]: Info: [wayland] Name: HDMI-A-2
-[2026-12-05 16:55:33.553]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
-[2026-12-05 16:55:33.553]: Info: [wayland] Offset: 2560x360
-[2026-12-05 16:55:33.553]: Info: [wayland] Logical size: 1920x1080
-[2026-12-05 16:55:33.554]: Info: [wlgrab] -------- Start of Wayland monitor list --------
-[2026-12-05 16:55:33.554]: Info: [wlgrab] Monitor 0 is DP-1: Microstep MSI MAG272CQR 0x30303152 (DP-1)
-[2026-12-05 16:55:33.554]: Info: [wlgrab] Monitor 1 is HDMI-A-2: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
-[2026-12-05 16:55:33.554]: Info: [wlgrab] --------- End of Wayland monitor list ---------
-[2026-12-05 16:55:33.719]: Info: // Testing for available encoders, this may generate errors. You can safely ignore those errors. //
-[2026-12-05 16:55:33.719]: Info: Trying encoder [nvenc]
-[2026-12-05 16:55:33.719]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
-[2026-12-05 16:55:33.719]: Error: Failed to drop CAP_SYS_ADMIN
-[2026-12-05 16:55:33.719]: Info: Screencasting with Wayland's protocol
-[2026-12-05 16:55:33.719]: Warning: This build does not include CUDA support. Falling back to GPU -> RAM -> GPU for NVENC.
-[2026-12-05 16:55:33.719]: Info: [wlgrab] Requested frame rate [60fps]
-[2026-12-05 16:55:33.719]: Info: [wayland] Found display [wayland-0]
-[2026-12-05 16:55:33.719]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
-[2026-12-05 16:55:33.719]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
-[2026-12-05 16:55:33.719]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
-[2026-12-05 16:55:33.719]: Info: [wayland] Found interface: wl_output(58) version 4
-[2026-12-05 16:55:33.719]: Info: [wayland] Found interface: wl_output(59) version 4
-[2026-12-05 16:55:33.719]: Info: [wayland] Resolution: 2560x1440
-[2026-12-05 16:55:33.720]: Info: [wayland] Resolution: 1920x1080
-[2026-12-05 16:55:33.720]: Info: [wayland] Name: DP-1
-[2026-12-05 16:55:33.720]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
-[2026-12-05 16:55:33.720]: Info: [wayland] Offset: 0x0
-[2026-12-05 16:55:33.720]: Info: [wayland] Logical size: 2560x1440
-[2026-12-05 16:55:33.720]: Info: [wayland] Name: HDMI-A-2
-[2026-12-05 16:55:33.720]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
-[2026-12-05 16:55:33.720]: Info: [wayland] Offset: 2560x360
-[2026-12-05 16:55:33.720]: Info: [wayland] Logical size: 1920x1080
-[2026-12-05 16:55:33.720]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
-[2026-12-05 16:55:33.730]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
-[2026-12-05 16:55:33.732]: Info: Creating encoder [h264_nvenc]
-[2026-12-05 16:55:33.732]: Info: Color coding: SDR (Rec. 601)
-[2026-12-05 16:55:33.732]: Info: Color depth: 8-bit
-[2026-12-05 16:55:33.732]: Info: Color range: JPEG
-[2026-12-05 16:55:33.733]: Error: [CUDA @ 0x5d1c29729b00] Cannot load libcuda.so.1
-[2026-12-05 16:55:33.733]: Error: [CUDA @ 0x5d1c29729b00] Could not dynamically load CUDA
-[2026-12-05 16:55:33.733]: Error: Failed to create a CUDA device: Operation not permitted
-[2026-12-05 16:55:33.734]: Info: Creating encoder [h264_nvenc]
-[2026-12-05 16:55:33.734]: Info: Color coding: SDR (Rec. 601)
-[2026-12-05 16:55:33.734]: Info: Color depth: 8-bit
-[2026-12-05 16:55:33.734]: Info: Color range: JPEG
-[2026-12-05 16:55:33.734]: Error: [CUDA @ 0x5d1c2970f000] Cannot load libcuda.so.1
-[2026-12-05 16:55:33.734]: Error: [CUDA @ 0x5d1c2970f000] Could not dynamically load CUDA
-[2026-12-05 16:55:33.734]: Error: Failed to create a CUDA device: Operation not permitted
-[2026-12-05 16:55:33.734]: Info: Encoder [nvenc] failed
-[2026-12-05 16:55:33.735]: Info: Trying encoder [vulkan]
-[2026-12-05 16:55:33.735]: Error: Failed to gain CAP_SYS_ADMIN
-[2026-12-05 16:55:33.735]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
-[2026-12-05 16:55:33.735]: Info: Screencasting with Wayland's protocol
-[2026-12-05 16:55:33.735]: Error: [wlgrab] Could not initialize display with the given hw device type.
-[2026-12-05 16:55:33.935]: Error: Failed to gain CAP_SYS_ADMIN
-[2026-12-05 16:55:33.935]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
-[2026-12-05 16:55:33.935]: Info: Screencasting with Wayland's protocol
-[2026-12-05 16:55:33.935]: Error: [wlgrab] Could not initialize display with the given hw device type.
-[2026-12-05 16:55:34.135]: Info: Encoder [vulkan] failed
-[2026-12-05 16:55:34.135]: Info: Trying encoder [vaapi]
-[2026-12-05 16:55:34.135]: Error: Failed to gain CAP_SYS_ADMIN
-[2026-12-05 16:55:34.135]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
-[2026-12-05 16:55:34.135]: Info: Screencasting with Wayland's protocol
-[2026-12-05 16:55:34.135]: Info: [wlgrab] Requested frame rate [60fps]
-[2026-12-05 16:55:34.135]: Info: [wayland] Found display [wayland-0]
-[2026-12-05 16:55:34.135]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
-[2026-12-05 16:55:34.135]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
-[2026-12-05 16:55:34.135]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
-[2026-12-05 16:55:34.135]: Info: [wayland] Found interface: wl_output(58) version 4
-[2026-12-05 16:55:34.135]: Info: [wayland] Found interface: wl_output(59) version 4
-[2026-12-05 16:55:34.135]: Info: [wayland] Resolution: 2560x1440
-[2026-12-05 16:55:34.135]: Info: [wayland] Resolution: 1920x1080
-[2026-12-05 16:55:34.135]: Info: [wayland] Name: DP-1
-[2026-12-05 16:55:34.135]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
-[2026-12-05 16:55:34.135]: Info: [wayland] Offset: 0x0
-[2026-12-05 16:55:34.135]: Info: [wayland] Logical size: 2560x1440
-[2026-12-05 16:55:34.135]: Info: [wayland] Name: HDMI-A-2
-[2026-12-05 16:55:34.135]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
-[2026-12-05 16:55:34.135]: Info: [wayland] Offset: 2560x360
-[2026-12-05 16:55:34.135]: Info: [wayland] Logical size: 1920x1080
-[2026-12-05 16:55:34.135]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
-[2026-12-05 16:55:34.135]: Info: Creating encoder [h264_vaapi]
-[2026-12-05 16:55:34.135]: Info: Color coding: SDR (Rec. 601)
-[2026-12-05 16:55:34.135]: Info: Color depth: 8-bit
-[2026-12-05 16:55:34.135]: Info: Color range: JPEG
-[2026-12-05 16:55:34.143]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
-[2026-12-05 16:55:34.149]: Info: vaapi vendor: Mesa Gallium driver 26.3.1 for AMD Radeon RX 9060 XT (radeonsi, gfx1200, ACO, DRM 3.64, 7.3.7)
-[2026-12-05 16:55:34.150]: Info: Streaming bitrate is 1000000
-[2026-12-05 16:55:34.151]: Info: Using normal encoding mode
-[2026-12-05 16:55:34.151]: Info: [VAAPI] Quality level set to 0 (fastest level: 32)
-[2026-12-05 16:55:34.151]: Info: [VAAPI] Using CBR rate control with standard VBV size
-[2026-12-05 16:55:34.183]: Info: Creating encoder [hevc_vaapi]
-[2026-12-05 16:55:34.183]: Info: Color coding: SDR (Rec. 601)
-[2026-12-05 16:55:34.183]: Info: Color depth: 8-bit
-[2026-12-05 16:55:34.183]: Info: Color range: JPEG
-[2026-12-05 16:55:34.189]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
-[2026-12-05 16:55:34.192]: Info: vaapi vendor: Mesa Gallium driver 26.3.1 for AMD Radeon RX 9060 XT (radeonsi, gfx1200, ACO, DRM 3.64, 7.3.7)
-[2026-12-05 16:55:34.192]: Info: Streaming bitrate is 1000000
-[2026-12-05 16:55:34.192]: Info: Using normal encoding mode
-[2026-12-05 16:55:34.192]: Info: [VAAPI] Quality level set to 0 (fastest level: 32)
-[2026-12-05 16:55:34.192]: Info: [VAAPI] Using CBR rate control with standard VBV size
-[2026-12-05 16:55:34.200]: Info: Creating encoder [av1_vaapi]
-[2026-12-05 16:55:34.200]: Info: Color coding: SDR (Rec. 601)
-[2026-12-05 16:55:34.200]: Info: Color depth: 8-bit
-[2026-12-05 16:55:34.200]: Info: Color range: JPEG
-[2026-12-05 16:55:34.206]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
-[2026-12-05 16:55:34.209]: Info: vaapi vendor: Mesa Gallium driver 26.3.1 for AMD Radeon RX 9060 XT (radeonsi, gfx1200, ACO, DRM 3.64, 7.3.7)
-[2026-12-05 16:55:34.209]: Info: Streaming bitrate is 1000000
-[2026-12-05 16:55:34.209]: Info: Using normal encoding mode
-[2026-12-05 16:55:34.209]: Info: [VAAPI] Quality level set to 0 (fastest level: 32)
-[2026-12-05 16:55:34.209]: Info: [VAAPI] Using VBR rate control with single frame VBV size (whitelist override)
-[2026-12-05 16:55:34.210]: Warning: [av1_vaapi @ 0x5d1c2970eac0] Multiple slices were requested but this codec does not support controlling slices.
-[2026-12-05 16:55:34.217]: Error: Failed to gain CAP_SYS_ADMIN
-[2026-12-05 16:55:34.217]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
-[2026-12-05 16:55:34.217]: Info: Screencasting with Wayland's protocol
-[2026-12-05 16:55:34.217]: Info: [wlgrab] Requested frame rate [60fps]
-[2026-12-05 16:55:34.217]: Info: [wayland] Found display [wayland-0]
-[2026-12-05 16:55:34.217]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
-[2026-12-05 16:55:34.217]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
-[2026-12-05 16:55:34.217]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
-[2026-12-05 16:55:34.217]: Info: [wayland] Found interface: wl_output(58) version 4
-[2026-12-05 16:55:34.217]: Info: [wayland] Found interface: wl_output(59) version 4
-[2026-12-05 16:55:34.217]: Info: [wayland] Resolution: 2560x1440
-[2026-12-05 16:55:34.217]: Info: [wayland] Resolution: 1920x1080
-[2026-12-05 16:55:34.217]: Info: [wayland] Name: DP-1
-[2026-12-05 16:55:34.217]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
-[2026-12-05 16:55:34.217]: Info: [wayland] Offset: 0x0
-[2026-12-05 16:55:34.217]: Info: [wayland] Logical size: 2560x1440
-[2026-12-05 16:55:34.217]: Info: [wayland] Name: HDMI-A-2
-[2026-12-05 16:55:34.217]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
-[2026-12-05 16:55:34.217]: Info: [wayland] Offset: 2560x360
-[2026-12-05 16:55:34.217]: Info: [wayland] Logical size: 1920x1080
-[2026-12-05 16:55:34.217]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
-[2026-12-05 16:55:34.217]: Error: Failed to gain CAP_SYS_ADMIN
-[2026-12-05 16:55:34.217]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
-[2026-12-05 16:55:34.217]: Info: Screencasting with Wayland's protocol
-[2026-12-05 16:55:34.217]: Info: [wlgrab] Requested frame rate [60fps]
-[2026-12-05 16:55:34.217]: Info: [wayland] Found display [wayland-0]
-[2026-12-05 16:55:34.217]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
-[2026-12-05 16:55:34.217]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
-[2026-12-05 16:55:34.217]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
-[2026-12-05 16:55:34.217]: Info: [wayland] Found interface: wl_output(58) version 4
-[2026-12-05 16:55:34.217]: Info: [wayland] Found interface: wl_output(59) version 4
-[2026-12-05 16:55:34.218]: Info: [wayland] Resolution: 2560x1440
-[2026-12-05 16:55:34.218]: Info: [wayland] Resolution: 1920x1080
-[2026-12-05 16:55:34.218]: Info: [wayland] Name: DP-1
-[2026-12-05 16:55:34.218]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
-[2026-12-05 16:55:34.218]: Info: [wayland] Offset: 0x0
-[2026-12-05 16:55:34.218]: Info: [wayland] Logical size: 2560x1440
-[2026-12-05 16:55:34.218]: Info: [wayland] Name: HDMI-A-2
-[2026-12-05 16:55:34.218]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
-[2026-12-05 16:55:34.218]: Info: [wayland] Offset: 2560x360
-[2026-12-05 16:55:34.218]: Info: [wayland] Logical size: 1920x1080
-[2026-12-05 16:55:34.218]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
-[2026-12-05 16:55:34.218]: Error: Failed to gain CAP_SYS_ADMIN
-[2026-12-05 16:55:34.218]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
-[2026-12-05 16:55:34.218]: Info: Screencasting with Wayland's protocol
-[2026-12-05 16:55:34.218]: Info: [wlgrab] Requested frame rate [60fps]
-[2026-12-05 16:55:34.218]: Info: [wayland] Found display [wayland-0]
-[2026-12-05 16:55:34.218]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
-[2026-12-05 16:55:34.218]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
-[2026-12-05 16:55:34.218]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
-[2026-12-05 16:55:34.218]: Info: [wayland] Found interface: wl_output(58) version 4
-[2026-12-05 16:55:34.218]: Info: [wayland] Found interface: wl_output(59) version 4
-[2026-12-05 16:55:34.218]: Info: [wayland] Resolution: 2560x1440
-[2026-12-05 16:55:34.218]: Info: [wayland] Resolution: 1920x1080
-[2026-12-05 16:55:34.218]: Info: [wayland] Name: DP-1
-[2026-12-05 16:55:34.218]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
-[2026-12-05 16:55:34.218]: Info: [wayland] Offset: 0x0
-[2026-12-05 16:55:34.218]: Info: [wayland] Logical size: 2560x1440
-[2026-12-05 16:55:34.218]: Info: [wayland] Name: HDMI-A-2
-[2026-12-05 16:55:34.218]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
-[2026-12-05 16:55:34.218]: Info: [wayland] Offset: 2560x360
-[2026-12-05 16:55:34.218]: Info: [wayland] Logical size: 1920x1080
-[2026-12-05 16:55:34.218]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
-[2026-12-05 16:55:34.218]: Info: Creating encoder [hevc_vaapi]
-[2026-12-05 16:55:34.218]: Info: Color coding: SDR (Rec. 709)
-[2026-12-05 16:55:34.218]: Info: Color depth: 10-bit
-[2026-12-05 16:55:34.218]: Info: Color range: JPEG
-[2026-12-05 16:55:34.224]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
-[2026-12-05 16:55:34.227]: Info: vaapi vendor: Mesa Gallium driver 26.3.1 for AMD Radeon RX 9060 XT (radeonsi, gfx1200, ACO, DRM 3.64, 7.3.7)
-[2026-12-05 16:55:34.228]: Info: Streaming bitrate is 1000000
-[2026-12-05 16:55:34.228]: Info: Using normal encoding mode
-[2026-12-05 16:55:34.228]: Info: [VAAPI] Quality level set to 0 (fastest level: 32)
-[2026-12-05 16:55:34.228]: Info: [VAAPI] Using CBR rate control with standard VBV size
-[2026-12-05 16:55:34.236]: Error: Failed to gain CAP_SYS_ADMIN
-[2026-12-05 16:55:34.237]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
-[2026-12-05 16:55:34.237]: Info: Screencasting with Wayland's protocol
-[2026-12-05 16:55:34.237]: Info: [wlgrab] Requested frame rate [60fps]
-[2026-12-05 16:55:34.237]: Info: [wayland] Found display [wayland-0]
-[2026-12-05 16:55:34.237]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
-[2026-12-05 16:55:34.237]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
-[2026-12-05 16:55:34.237]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
-[2026-12-05 16:55:34.237]: Info: [wayland] Found interface: wl_output(58) version 4
-[2026-12-05 16:55:34.237]: Info: [wayland] Found interface: wl_output(59) version 4
-[2026-12-05 16:55:34.237]: Info: [wayland] Resolution: 2560x1440
-[2026-12-05 16:55:34.237]: Info: [wayland] Resolution: 1920x1080
-[2026-12-05 16:55:34.237]: Info: [wayland] Name: DP-1
-[2026-12-05 16:55:34.237]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
-[2026-12-05 16:55:34.237]: Info: [wayland] Offset: 0x0
-[2026-12-05 16:55:34.237]: Info: [wayland] Logical size: 2560x1440
-[2026-12-05 16:55:34.237]: Info: [wayland] Name: HDMI-A-2
-[2026-12-05 16:55:34.237]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
-[2026-12-05 16:55:34.237]: Info: [wayland] Offset: 2560x360
-[2026-12-05 16:55:34.237]: Info: [wayland] Logical size: 1920x1080
-[2026-12-05 16:55:34.237]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
-[2026-12-05 16:55:34.237]: Error: Failed to gain CAP_SYS_ADMIN
-[2026-12-05 16:55:34.237]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
-[2026-12-05 16:55:34.237]: Info: Screencasting with Wayland's protocol
-[2026-12-05 16:55:34.237]: Info: [wlgrab] Requested frame rate [60fps]
-[2026-12-05 16:55:34.237]: Info: [wayland] Found display [wayland-0]
-[2026-12-05 16:55:34.237]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
-[2026-12-05 16:55:34.237]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
-[2026-12-05 16:55:34.237]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
-[2026-12-05 16:55:34.237]: Info: [wayland] Found interface: wl_output(58) version 4
-[2026-12-05 16:55:34.237]: Info: [wayland] Found interface: wl_output(59) version 4
-[2026-12-05 16:55:34.237]: Info: [wayland] Resolution: 2560x1440
-[2026-12-05 16:55:34.237]: Info: [wayland] Resolution: 1920x1080
-[2026-12-05 16:55:34.237]: Info: [wayland] Name: DP-1
-[2026-12-05 16:55:34.237]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
-[2026-12-05 16:55:34.237]: Info: [wayland] Offset: 0x0
-[2026-12-05 16:55:34.237]: Info: [wayland] Logical size: 2560x1440
-[2026-12-05 16:55:34.237]: Info: [wayland] Name: HDMI-A-2
-[2026-12-05 16:55:34.237]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
-[2026-12-05 16:55:34.237]: Info: [wayland] Offset: 2560x360
-[2026-12-05 16:55:34.237]: Info: [wayland] Logical size: 1920x1080
-[2026-12-05 16:55:34.237]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
-[2026-12-05 16:55:34.237]: Error: Failed to gain CAP_SYS_ADMIN
-[2026-12-05 16:55:34.237]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
-[2026-12-05 16:55:34.237]: Info: Screencasting with Wayland's protocol
-[2026-12-05 16:55:34.237]: Info: [wlgrab] Requested frame rate [60fps]
-[2026-12-05 16:55:34.237]: Info: [wayland] Found display [wayland-0]
-[2026-12-05 16:55:34.237]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
-[2026-12-05 16:55:34.237]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
-[2026-12-05 16:55:34.237]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
-[2026-12-05 16:55:34.237]: Info: [wayland] Found interface: wl_output(58) version 4
-[2026-12-05 16:55:34.237]: Info: [wayland] Found interface: wl_output(59) version 4
-[2026-12-05 16:55:34.238]: Info: [wayland] Resolution: 2560x1440
-[2026-12-05 16:55:34.238]: Info: [wayland] Resolution: 1920x1080
-[2026-12-05 16:55:34.238]: Info: [wayland] Name: DP-1
-[2026-12-05 16:55:34.238]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
-[2026-12-05 16:55:34.238]: Info: [wayland] Offset: 0x0
-[2026-12-05 16:55:34.238]: Info: [wayland] Logical size: 2560x1440
-[2026-12-05 16:55:34.238]: Info: [wayland] Name: HDMI-A-2
-[2026-12-05 16:55:34.238]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
-[2026-12-05 16:55:34.238]: Info: [wayland] Offset: 2560x360
-[2026-12-05 16:55:34.238]: Info: [wayland] Logical size: 1920x1080
-[2026-12-05 16:55:34.238]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
-[2026-12-05 16:55:34.238]: Info: Creating encoder [av1_vaapi]
-[2026-12-05 16:55:34.238]: Info: Color coding: SDR (Rec. 709)
-[2026-12-05 16:55:34.238]: Info: Color depth: 10-bit
-[2026-12-05 16:55:34.238]: Info: Color range: JPEG
-[2026-12-05 16:55:34.244]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
-[2026-12-05 16:55:34.248]: Info: vaapi vendor: Mesa Gallium driver 26.3.1 for AMD Radeon RX 9060 XT (radeonsi, gfx1200, ACO, DRM 3.64, 7.3.7)
-[2026-12-05 16:55:34.248]: Info: Streaming bitrate is 1000000
-[2026-12-05 16:55:34.248]: Info: Using normal encoding mode
-[2026-12-05 16:55:34.248]: Info: [VAAPI] Quality level set to 0 (fastest level: 32)
-[2026-12-05 16:55:34.248]: Info: [VAAPI] Using VBR rate control with single frame VBV size (whitelist override)
-[2026-12-05 16:55:34.248]: Warning: [av1_vaapi @ 0x5d1c2970eac0] Multiple slices were requested but this codec does not support controlling slices.
-[2026-12-05 16:55:34.257]: Error: Failed to gain CAP_SYS_ADMIN
-[2026-12-05 16:55:34.257]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
-[2026-12-05 16:55:34.257]: Info: Screencasting with Wayland's protocol
-[2026-12-05 16:55:34.257]: Info: [wlgrab] Requested frame rate [60fps]
-[2026-12-05 16:55:34.257]: Info: [wayland] Found display [wayland-0]
-[2026-12-05 16:55:34.257]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
-[2026-12-05 16:55:34.257]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
-[2026-12-05 16:55:34.257]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
-[2026-12-05 16:55:34.257]: Info: [wayland] Found interface: wl_output(58) version 4
-[2026-12-05 16:55:34.257]: Info: [wayland] Found interface: wl_output(59) version 4
-[2026-12-05 16:55:34.257]: Info: [wayland] Resolution: 2560x1440
-[2026-12-05 16:55:34.257]: Info: [wayland] Resolution: 1920x1080
-[2026-12-05 16:55:34.257]: Info: [wayland] Name: DP-1
-[2026-12-05 16:55:34.257]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
-[2026-12-05 16:55:34.257]: Info: [wayland] Offset: 0x0
-[2026-12-05 16:55:34.257]: Info: [wayland] Logical size: 2560x1440
-[2026-12-05 16:55:34.257]: Info: [wayland] Name: HDMI-A-2
-[2026-12-05 16:55:34.257]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
-[2026-12-05 16:55:34.257]: Info: [wayland] Offset: 2560x360
-[2026-12-05 16:55:34.257]: Info: [wayland] Logical size: 1920x1080
-[2026-12-05 16:55:34.257]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
-[2026-12-05 16:55:34.257]: Info: 
-[2026-12-05 16:55:34.257]: Info: // Ignore any errors mentioned above, they are not relevant. //
-[2026-12-05 16:55:34.257]: Info: 
-[2026-12-05 16:55:34.257]: Info: Found H.264 encoder: h264_vaapi [vaapi]
-[2026-12-05 16:55:34.257]: Info: Found HEVC encoder: hevc_vaapi [vaapi]
-[2026-12-05 16:55:34.257]: Info: Found AV1 encoder: av1_vaapi [vaapi]
-[2026-12-05 16:55:34.259]: Info: Starting system tray
-[2026-12-05 16:55:34.260]: Info: Adding avahi service Everdawn
-[2026-12-05 16:55:34.262]: Info: Configuration UI available at [https://localhost:47990]
-[2026-12-05 16:55:34.425]: Info: System tray created
-[2026-12-05 16:55:34.425]: Info: Starting main loop
-[2026-12-05 16:55:34.426]: Warning: Qt: Failed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: Connection already associated with an application ID")
-[2026-12-05 16:55:35.249]: Info: Avahi service Everdawn successfully established.
-[2026-12-06 04:33:11.867]: Info: Terminate handler called
-[2026-12-06 04:33:11.868]: Info: Main loop has exited
+[2026-12-19 10:27:53.451]: Info: Sunshine version: 2026.914.233613 commit: refs/tags/v2026.914.233613
+[2026-12-19 10:27:53.451]: Info: Package Publisher: nixpkgs
+[2026-12-19 10:27:53.451]: Info: Publisher Website: https://nixos.org
+[2026-12-19 10:27:53.451]: Info: Get support: https://github.com/NixOS/nixpkgs/issues
+[2026-12-19 10:27:53.451]: Info: config: 'capture' = wlr
+[2026-12-19 10:27:53.451]: Info: config: 'min_threads' = 4
+[2026-12-19 10:27:53.451]: Info: config: 'output_name' = HDMI-A-2
+[2026-12-19 10:27:53.452]: Warning: Couldn't find app image at path [/home/ozgur/Downloads/75aa8b706f903246482bf8d9568a6aae.png]
+[2026-12-19 10:27:53.453]: Info: [wayland] Found display [wayland-0]
+[2026-12-19 10:27:53.453]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
+[2026-12-19 10:27:53.453]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
+[2026-12-19 10:27:53.453]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
+[2026-12-19 10:27:53.453]: Info: [wayland] Found interface: wl_output(59) version 4
+[2026-12-19 10:27:53.453]: Info: [wayland] Found interface: wl_output(60) version 4
+[2026-12-19 10:27:53.453]: Info: [wayland] Resolution: 2560x1440
+[2026-12-19 10:27:53.453]: Info: [wayland] Resolution: 1920x1080
+[2026-12-19 10:27:53.453]: Info: [wayland] Name: DP-1
+[2026-12-19 10:27:53.453]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 10:27:53.453]: Info: [wayland] Offset: 0x0
+[2026-12-19 10:27:53.453]: Info: [wayland] Logical size: 2560x1440
+[2026-12-19 10:27:53.453]: Info: [wayland] Name: HDMI-A-2
+[2026-12-19 10:27:53.453]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 10:27:53.453]: Info: [wayland] Offset: 2560x360
+[2026-12-19 10:27:53.453]: Info: [wayland] Logical size: 1920x1080
+[2026-12-19 10:27:53.453]: Info: [wlgrab] -------- Start of Wayland monitor list --------
+[2026-12-19 10:27:53.453]: Info: [wlgrab] Monitor 0 is DP-1: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 10:27:53.453]: Info: [wlgrab] Monitor 1 is HDMI-A-2: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 10:27:53.453]: Info: [wlgrab] --------- End of Wayland monitor list ---------
+[2026-12-19 10:27:53.577]: Info: // Testing for available encoders, this may generate errors. You can safely ignore those errors. //
+[2026-12-19 10:27:53.577]: Info: Trying encoder [nvenc]
+[2026-12-19 10:27:53.577]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-19 10:27:53.577]: Error: Failed to drop CAP_SYS_ADMIN
+[2026-12-19 10:27:53.577]: Info: Screencasting with Wayland's protocol
+[2026-12-19 10:27:53.577]: Warning: This build does not include CUDA support. Falling back to GPU -> RAM -> GPU for NVENC.
+[2026-12-19 10:27:53.577]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-12-19 10:27:53.577]: Info: [wayland] Found display [wayland-0]
+[2026-12-19 10:27:53.586]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
+[2026-12-19 10:27:53.586]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
+[2026-12-19 10:27:53.586]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
+[2026-12-19 10:27:53.586]: Info: [wayland] Found interface: wl_output(59) version 4
+[2026-12-19 10:27:53.586]: Info: [wayland] Found interface: wl_output(60) version 4
+[2026-12-19 10:27:53.587]: Info: [wayland] Resolution: 2560x1440
+[2026-12-19 10:27:53.587]: Info: [wayland] Resolution: 1920x1080
+[2026-12-19 10:27:53.587]: Info: [wayland] Name: DP-1
+[2026-12-19 10:27:53.587]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 10:27:53.587]: Info: [wayland] Offset: 0x0
+[2026-12-19 10:27:53.587]: Info: [wayland] Logical size: 2560x1440
+[2026-12-19 10:27:53.587]: Info: [wayland] Name: HDMI-A-2
+[2026-12-19 10:27:53.587]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 10:27:53.587]: Info: [wayland] Offset: 2560x360
+[2026-12-19 10:27:53.587]: Info: [wayland] Logical size: 1920x1080
+[2026-12-19 10:27:53.587]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
+[2026-12-19 10:27:53.598]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
+[2026-12-19 10:27:53.601]: Info: Creating encoder [h264_nvenc]
+[2026-12-19 10:27:53.601]: Info: Color coding: SDR (Rec. 601)
+[2026-12-19 10:27:53.601]: Info: Color depth: 8-bit
+[2026-12-19 10:27:53.601]: Info: Color range: JPEG
+[2026-12-19 10:27:53.601]: Error: [CUDA @ 0x5a3696f7d580] Cannot load libcuda.so.1
+[2026-12-19 10:27:53.601]: Error: [CUDA @ 0x5a3696f7d580] Could not dynamically load CUDA
+[2026-12-19 10:27:53.601]: Error: Failed to create a CUDA device: Operation not permitted
+[2026-12-19 10:27:53.601]: Info: Creating encoder [h264_nvenc]
+[2026-12-19 10:27:53.601]: Info: Color coding: SDR (Rec. 601)
+[2026-12-19 10:27:53.601]: Info: Color depth: 8-bit
+[2026-12-19 10:27:53.601]: Info: Color range: JPEG
+[2026-12-19 10:27:53.601]: Error: [CUDA @ 0x5a3696f7d700] Cannot load libcuda.so.1
+[2026-12-19 10:27:53.601]: Error: [CUDA @ 0x5a3696f7d700] Could not dynamically load CUDA
+[2026-12-19 10:27:53.601]: Error: Failed to create a CUDA device: Operation not permitted
+[2026-12-19 10:27:53.601]: Info: Encoder [nvenc] failed
+[2026-12-19 10:27:53.602]: Info: Trying encoder [vulkan]
+[2026-12-19 10:27:53.602]: Error: Failed to gain CAP_SYS_ADMIN
+[2026-12-19 10:27:53.602]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-19 10:27:53.602]: Info: Screencasting with Wayland's protocol
+[2026-12-19 10:27:53.602]: Error: [wlgrab] Could not initialize display with the given hw device type.
+[2026-12-19 10:27:53.802]: Error: Failed to gain CAP_SYS_ADMIN
+[2026-12-19 10:27:53.802]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-19 10:27:53.802]: Info: Screencasting with Wayland's protocol
+[2026-12-19 10:27:53.802]: Error: [wlgrab] Could not initialize display with the given hw device type.
+[2026-12-19 10:27:54.002]: Info: Encoder [vulkan] failed
+[2026-12-19 10:27:54.002]: Info: Trying encoder [vaapi]
+[2026-12-19 10:27:54.002]: Error: Failed to gain CAP_SYS_ADMIN
+[2026-12-19 10:27:54.003]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-19 10:27:54.003]: Info: Screencasting with Wayland's protocol
+[2026-12-19 10:27:54.003]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-12-19 10:27:54.003]: Info: [wayland] Found display [wayland-0]
+[2026-12-19 10:27:54.003]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
+[2026-12-19 10:27:54.003]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
+[2026-12-19 10:27:54.003]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
+[2026-12-19 10:27:54.003]: Info: [wayland] Found interface: wl_output(59) version 4
+[2026-12-19 10:27:54.003]: Info: [wayland] Found interface: wl_output(60) version 4
+[2026-12-19 10:27:54.003]: Info: [wayland] Resolution: 2560x1440
+[2026-12-19 10:27:54.003]: Info: [wayland] Resolution: 1920x1080
+[2026-12-19 10:27:54.003]: Info: [wayland] Name: DP-1
+[2026-12-19 10:27:54.003]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 10:27:54.003]: Info: [wayland] Offset: 0x0
+[2026-12-19 10:27:54.003]: Info: [wayland] Logical size: 2560x1440
+[2026-12-19 10:27:54.003]: Info: [wayland] Name: HDMI-A-2
+[2026-12-19 10:27:54.003]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 10:27:54.003]: Info: [wayland] Offset: 2560x360
+[2026-12-19 10:27:54.003]: Info: [wayland] Logical size: 1920x1080
+[2026-12-19 10:27:54.003]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
+[2026-12-19 10:27:54.003]: Info: Creating encoder [h264_vaapi]
+[2026-12-19 10:27:54.003]: Info: Color coding: SDR (Rec. 601)
+[2026-12-19 10:27:54.003]: Info: Color depth: 8-bit
+[2026-12-19 10:27:54.003]: Info: Color range: JPEG
+[2026-12-19 10:27:54.011]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
+[2026-12-19 10:27:54.014]: Info: vaapi vendor: Mesa Gallium driver 26.3.2 for AMD Radeon RX 9060 XT (radeonsi, gfx1200, ACO, DRM 3.64, 7.3.8)
+[2026-12-19 10:27:54.015]: Info: Streaming bitrate is 1000000
+[2026-12-19 10:27:54.015]: Info: Using normal encoding mode
+[2026-12-19 10:27:54.015]: Info: [VAAPI] Quality level set to 0 (fastest level: 32)
+[2026-12-19 10:27:54.015]: Info: [VAAPI] Using CBR rate control with standard VBV size
+[2026-12-19 10:27:54.029]: Info: Creating encoder [hevc_vaapi]
+[2026-12-19 10:27:54.029]: Info: Color coding: SDR (Rec. 601)
+[2026-12-19 10:27:54.029]: Info: Color depth: 8-bit
+[2026-12-19 10:27:54.029]: Info: Color range: JPEG
+[2026-12-19 10:27:54.036]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
+[2026-12-19 10:27:54.040]: Info: vaapi vendor: Mesa Gallium driver 26.3.2 for AMD Radeon RX 9060 XT (radeonsi, gfx1200, ACO, DRM 3.64, 7.3.8)
+[2026-12-19 10:27:54.040]: Info: Streaming bitrate is 1000000
+[2026-12-19 10:27:54.040]: Info: Using normal encoding mode
+[2026-12-19 10:27:54.040]: Info: [VAAPI] Quality level set to 0 (fastest level: 32)
+[2026-12-19 10:27:54.040]: Info: [VAAPI] Using CBR rate control with standard VBV size
+[2026-12-19 10:27:54.051]: Info: Creating encoder [av1_vaapi]
+[2026-12-19 10:27:54.051]: Info: Color coding: SDR (Rec. 601)
+[2026-12-19 10:27:54.051]: Info: Color depth: 8-bit
+[2026-12-19 10:27:54.051]: Info: Color range: JPEG
+[2026-12-19 10:27:54.058]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
+[2026-12-19 10:27:54.062]: Info: vaapi vendor: Mesa Gallium driver 26.3.2 for AMD Radeon RX 9060 XT (radeonsi, gfx1200, ACO, DRM 3.64, 7.3.8)
+[2026-12-19 10:27:54.062]: Info: Streaming bitrate is 1000000
+[2026-12-19 10:27:54.062]: Info: Using normal encoding mode
+[2026-12-19 10:27:54.062]: Info: [VAAPI] Quality level set to 0 (fastest level: 32)
+[2026-12-19 10:27:54.062]: Info: [VAAPI] Using VBR rate control with single frame VBV size (whitelist override)
+[2026-12-19 10:27:54.062]: Warning: [av1_vaapi @ 0x5a3696f7dc40] Multiple slices were requested but this codec does not support controlling slices.
+[2026-12-19 10:27:54.072]: Error: Failed to gain CAP_SYS_ADMIN
+[2026-12-19 10:27:54.072]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-19 10:27:54.072]: Info: Screencasting with Wayland's protocol
+[2026-12-19 10:27:54.072]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-12-19 10:27:54.072]: Info: [wayland] Found display [wayland-0]
+[2026-12-19 10:27:54.072]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
+[2026-12-19 10:27:54.072]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
+[2026-12-19 10:27:54.072]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
+[2026-12-19 10:27:54.072]: Info: [wayland] Found interface: wl_output(59) version 4
+[2026-12-19 10:27:54.072]: Info: [wayland] Found interface: wl_output(60) version 4
+[2026-12-19 10:27:54.073]: Info: [wayland] Resolution: 2560x1440
+[2026-12-19 10:27:54.073]: Info: [wayland] Resolution: 1920x1080
+[2026-12-19 10:27:54.073]: Info: [wayland] Name: DP-1
+[2026-12-19 10:27:54.073]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 10:27:54.073]: Info: [wayland] Offset: 0x0
+[2026-12-19 10:27:54.073]: Info: [wayland] Logical size: 2560x1440
+[2026-12-19 10:27:54.073]: Info: [wayland] Name: HDMI-A-2
+[2026-12-19 10:27:54.073]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 10:27:54.073]: Info: [wayland] Offset: 2560x360
+[2026-12-19 10:27:54.073]: Info: [wayland] Logical size: 1920x1080
+[2026-12-19 10:27:54.073]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
+[2026-12-19 10:27:54.073]: Error: Failed to gain CAP_SYS_ADMIN
+[2026-12-19 10:27:54.073]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-19 10:27:54.073]: Info: Screencasting with Wayland's protocol
+[2026-12-19 10:27:54.073]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-12-19 10:27:54.073]: Info: [wayland] Found display [wayland-0]
+[2026-12-19 10:27:54.073]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
+[2026-12-19 10:27:54.073]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
+[2026-12-19 10:27:54.073]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
+[2026-12-19 10:27:54.073]: Info: [wayland] Found interface: wl_output(59) version 4
+[2026-12-19 10:27:54.073]: Info: [wayland] Found interface: wl_output(60) version 4
+[2026-12-19 10:27:54.074]: Info: [wayland] Resolution: 2560x1440
+[2026-12-19 10:27:54.074]: Info: [wayland] Resolution: 1920x1080
+[2026-12-19 10:27:54.074]: Info: [wayland] Name: DP-1
+[2026-12-19 10:27:54.074]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 10:27:54.074]: Info: [wayland] Offset: 0x0
+[2026-12-19 10:27:54.074]: Info: [wayland] Logical size: 2560x1440
+[2026-12-19 10:27:54.074]: Info: [wayland] Name: HDMI-A-2
+[2026-12-19 10:27:54.074]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 10:27:54.074]: Info: [wayland] Offset: 2560x360
+[2026-12-19 10:27:54.074]: Info: [wayland] Logical size: 1920x1080
+[2026-12-19 10:27:54.074]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
+[2026-12-19 10:27:54.074]: Error: Failed to gain CAP_SYS_ADMIN
+[2026-12-19 10:27:54.074]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-19 10:27:54.074]: Info: Screencasting with Wayland's protocol
+[2026-12-19 10:27:54.074]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-12-19 10:27:54.074]: Info: [wayland] Found display [wayland-0]
+[2026-12-19 10:27:54.074]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
+[2026-12-19 10:27:54.074]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
+[2026-12-19 10:27:54.074]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
+[2026-12-19 10:27:54.074]: Info: [wayland] Found interface: wl_output(59) version 4
+[2026-12-19 10:27:54.074]: Info: [wayland] Found interface: wl_output(60) version 4
+[2026-12-19 10:27:54.074]: Info: [wayland] Resolution: 2560x1440
+[2026-12-19 10:27:54.074]: Info: [wayland] Resolution: 1920x1080
+[2026-12-19 10:27:54.074]: Info: [wayland] Name: DP-1
+[2026-12-19 10:27:54.074]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 10:27:54.074]: Info: [wayland] Offset: 0x0
+[2026-12-19 10:27:54.074]: Info: [wayland] Logical size: 2560x1440
+[2026-12-19 10:27:54.074]: Info: [wayland] Name: HDMI-A-2
+[2026-12-19 10:27:54.074]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 10:27:54.074]: Info: [wayland] Offset: 2560x360
+[2026-12-19 10:27:54.074]: Info: [wayland] Logical size: 1920x1080
+[2026-12-19 10:27:54.074]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
+[2026-12-19 10:27:54.074]: Info: Creating encoder [hevc_vaapi]
+[2026-12-19 10:27:54.074]: Info: Color coding: SDR (Rec. 709)
+[2026-12-19 10:27:54.074]: Info: Color depth: 10-bit
+[2026-12-19 10:27:54.074]: Info: Color range: JPEG
+[2026-12-19 10:27:54.081]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
+[2026-12-19 10:27:54.085]: Info: vaapi vendor: Mesa Gallium driver 26.3.2 for AMD Radeon RX 9060 XT (radeonsi, gfx1200, ACO, DRM 3.64, 7.3.8)
+[2026-12-19 10:27:54.086]: Info: Streaming bitrate is 1000000
+[2026-12-19 10:27:54.086]: Info: Using normal encoding mode
+[2026-12-19 10:27:54.086]: Info: [VAAPI] Quality level set to 0 (fastest level: 32)
+[2026-12-19 10:27:54.086]: Info: [VAAPI] Using CBR rate control with standard VBV size
+[2026-12-19 10:27:54.095]: Error: Failed to gain CAP_SYS_ADMIN
+[2026-12-19 10:27:54.095]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-19 10:27:54.095]: Info: Screencasting with Wayland's protocol
+[2026-12-19 10:27:54.095]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-12-19 10:27:54.095]: Info: [wayland] Found display [wayland-0]
+[2026-12-19 10:27:54.095]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
+[2026-12-19 10:27:54.095]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
+[2026-12-19 10:27:54.095]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
+[2026-12-19 10:27:54.095]: Info: [wayland] Found interface: wl_output(59) version 4
+[2026-12-19 10:27:54.095]: Info: [wayland] Found interface: wl_output(60) version 4
+[2026-12-19 10:27:54.095]: Info: [wayland] Resolution: 2560x1440
+[2026-12-19 10:27:54.095]: Info: [wayland] Resolution: 1920x1080
+[2026-12-19 10:27:54.095]: Info: [wayland] Name: DP-1
+[2026-12-19 10:27:54.095]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 10:27:54.095]: Info: [wayland] Offset: 0x0
+[2026-12-19 10:27:54.095]: Info: [wayland] Logical size: 2560x1440
+[2026-12-19 10:27:54.095]: Info: [wayland] Name: HDMI-A-2
+[2026-12-19 10:27:54.095]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 10:27:54.095]: Info: [wayland] Offset: 2560x360
+[2026-12-19 10:27:54.095]: Info: [wayland] Logical size: 1920x1080
+[2026-12-19 10:27:54.095]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
+[2026-12-19 10:27:54.095]: Error: Failed to gain CAP_SYS_ADMIN
+[2026-12-19 10:27:54.095]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-19 10:27:54.095]: Info: Screencasting with Wayland's protocol
+[2026-12-19 10:27:54.095]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-12-19 10:27:54.095]: Info: [wayland] Found display [wayland-0]
+[2026-12-19 10:27:54.095]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
+[2026-12-19 10:27:54.096]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
+[2026-12-19 10:27:54.096]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
+[2026-12-19 10:27:54.096]: Info: [wayland] Found interface: wl_output(59) version 4
+[2026-12-19 10:27:54.096]: Info: [wayland] Found interface: wl_output(60) version 4
+[2026-12-19 10:27:54.096]: Info: [wayland] Resolution: 2560x1440
+[2026-12-19 10:27:54.096]: Info: [wayland] Resolution: 1920x1080
+[2026-12-19 10:27:54.096]: Info: [wayland] Name: DP-1
+[2026-12-19 10:27:54.096]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 10:27:54.096]: Info: [wayland] Offset: 0x0
+[2026-12-19 10:27:54.096]: Info: [wayland] Logical size: 2560x1440
+[2026-12-19 10:27:54.096]: Info: [wayland] Name: HDMI-A-2
+[2026-12-19 10:27:54.096]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 10:27:54.096]: Info: [wayland] Offset: 2560x360
+[2026-12-19 10:27:54.096]: Info: [wayland] Logical size: 1920x1080
+[2026-12-19 10:27:54.096]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
+[2026-12-19 10:27:54.096]: Error: Failed to gain CAP_SYS_ADMIN
+[2026-12-19 10:27:54.096]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-19 10:27:54.096]: Info: Screencasting with Wayland's protocol
+[2026-12-19 10:27:54.096]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-12-19 10:27:54.096]: Info: [wayland] Found display [wayland-0]
+[2026-12-19 10:27:54.096]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
+[2026-12-19 10:27:54.096]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
+[2026-12-19 10:27:54.096]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
+[2026-12-19 10:27:54.096]: Info: [wayland] Found interface: wl_output(59) version 4
+[2026-12-19 10:27:54.096]: Info: [wayland] Found interface: wl_output(60) version 4
+[2026-12-19 10:27:54.096]: Info: [wayland] Resolution: 2560x1440
+[2026-12-19 10:27:54.096]: Info: [wayland] Resolution: 1920x1080
+[2026-12-19 10:27:54.096]: Info: [wayland] Name: DP-1
+[2026-12-19 10:27:54.096]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 10:27:54.096]: Info: [wayland] Offset: 0x0
+[2026-12-19 10:27:54.096]: Info: [wayland] Logical size: 2560x1440
+[2026-12-19 10:27:54.096]: Info: [wayland] Name: HDMI-A-2
+[2026-12-19 10:27:54.096]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 10:27:54.096]: Info: [wayland] Offset: 2560x360
+[2026-12-19 10:27:54.096]: Info: [wayland] Logical size: 1920x1080
+[2026-12-19 10:27:54.096]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
+[2026-12-19 10:27:54.096]: Info: Creating encoder [av1_vaapi]
+[2026-12-19 10:27:54.096]: Info: Color coding: SDR (Rec. 709)
+[2026-12-19 10:27:54.096]: Info: Color depth: 10-bit
+[2026-12-19 10:27:54.096]: Info: Color range: JPEG
+[2026-12-19 10:27:54.102]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
+[2026-12-19 10:27:54.105]: Info: vaapi vendor: Mesa Gallium driver 26.3.2 for AMD Radeon RX 9060 XT (radeonsi, gfx1200, ACO, DRM 3.64, 7.3.8)
+[2026-12-19 10:27:54.105]: Info: Streaming bitrate is 1000000
+[2026-12-19 10:27:54.106]: Info: Using normal encoding mode
+[2026-12-19 10:27:54.106]: Info: [VAAPI] Quality level set to 0 (fastest level: 32)
+[2026-12-19 10:27:54.106]: Info: [VAAPI] Using VBR rate control with single frame VBV size (whitelist override)
+[2026-12-19 10:27:54.106]: Warning: [av1_vaapi @ 0x5a3696f7dc40] Multiple slices were requested but this codec does not support controlling slices.
+[2026-12-19 10:27:54.113]: Error: Failed to gain CAP_SYS_ADMIN
+[2026-12-19 10:27:54.113]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-19 10:27:54.113]: Info: Screencasting with Wayland's protocol
+[2026-12-19 10:27:54.113]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-12-19 10:27:54.113]: Info: [wayland] Found display [wayland-0]
+[2026-12-19 10:27:54.113]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
+[2026-12-19 10:27:54.113]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
+[2026-12-19 10:27:54.113]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
+[2026-12-19 10:27:54.113]: Info: [wayland] Found interface: wl_output(59) version 4
+[2026-12-19 10:27:54.114]: Info: [wayland] Found interface: wl_output(60) version 4
+[2026-12-19 10:27:54.114]: Info: [wayland] Resolution: 2560x1440
+[2026-12-19 10:27:54.114]: Info: [wayland] Resolution: 1920x1080
+[2026-12-19 10:27:54.114]: Info: [wayland] Name: DP-1
+[2026-12-19 10:27:54.114]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 10:27:54.114]: Info: [wayland] Offset: 0x0
+[2026-12-19 10:27:54.114]: Info: [wayland] Logical size: 2560x1440
+[2026-12-19 10:27:54.114]: Info: [wayland] Name: HDMI-A-2
+[2026-12-19 10:27:54.114]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 10:27:54.114]: Info: [wayland] Offset: 2560x360
+[2026-12-19 10:27:54.114]: Info: [wayland] Logical size: 1920x1080
+[2026-12-19 10:27:54.114]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
+[2026-12-19 10:27:54.114]: Info: 
+[2026-12-19 10:27:54.114]: Info: // Ignore any errors mentioned above, they are not relevant. //
+[2026-12-19 10:27:54.114]: Info: 
+[2026-12-19 10:27:54.114]: Info: Found H.264 encoder: h264_vaapi [vaapi]
+[2026-12-19 10:27:54.114]: Info: Found HEVC encoder: hevc_vaapi [vaapi]
+[2026-12-19 10:27:54.114]: Info: Found AV1 encoder: av1_vaapi [vaapi]
+[2026-12-19 10:27:54.114]: Info: Starting system tray
+[2026-12-19 10:27:54.115]: Info: Adding avahi service Everdawn
+[2026-12-19 10:27:54.116]: Info: Configuration UI available at [https://localhost:47990]
+[2026-12-19 10:27:54.151]: Info: System tray created
+[2026-12-19 10:27:54.151]: Info: Starting main loop
+[2026-12-19 10:27:54.923]: Info: Avahi service Everdawn successfully established.
+[2026-12-19 12:18:33.022]: Info: Display device configuration is disabled. Reverting any active display device configuration.
+[2026-12-19 12:18:33.024]: Info: // Testing for available encoders, this may generate errors. You can safely ignore those errors. //
+[2026-12-19 12:18:33.024]: Info: Trying encoder [nvenc]
+[2026-12-19 12:18:33.024]: Error: Failed to gain CAP_SYS_ADMIN
+[2026-12-19 12:18:33.024]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-19 12:18:33.024]: Info: Screencasting with Wayland's protocol
+[2026-12-19 12:18:33.024]: Warning: This build does not include CUDA support. Falling back to GPU -> RAM -> GPU for NVENC.
+[2026-12-19 12:18:33.024]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-12-19 12:18:33.024]: Info: [wayland] Found display [wayland-0]
+[2026-12-19 12:18:33.024]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
+[2026-12-19 12:18:33.024]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
+[2026-12-19 12:18:33.024]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
+[2026-12-19 12:18:33.024]: Info: [wayland] Found interface: wl_output(59) version 4
+[2026-12-19 12:18:33.024]: Info: [wayland] Found interface: wl_output(60) version 4
+[2026-12-19 12:18:33.024]: Info: [wayland] Resolution: 2560x1440
+[2026-12-19 12:18:33.024]: Info: [wayland] Resolution: 1920x1080
+[2026-12-19 12:18:33.024]: Info: [wayland] Name: DP-1
+[2026-12-19 12:18:33.024]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 12:18:33.024]: Info: [wayland] Offset: 0x0
+[2026-12-19 12:18:33.024]: Info: [wayland] Logical size: 2560x1440
+[2026-12-19 12:18:33.024]: Info: [wayland] Name: HDMI-A-2
+[2026-12-19 12:18:33.024]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 12:18:33.024]: Info: [wayland] Offset: 2560x360
+[2026-12-19 12:18:33.024]: Info: [wayland] Logical size: 1920x1080
+[2026-12-19 12:18:33.024]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
+[2026-12-19 12:18:33.034]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
+[2026-12-19 12:18:33.035]: Info: Creating encoder [h264_nvenc]
+[2026-12-19 12:18:33.035]: Info: Color coding: SDR (Rec. 601)
+[2026-12-19 12:18:33.035]: Info: Color depth: 8-bit
+[2026-12-19 12:18:33.035]: Info: Color range: JPEG
+[2026-12-19 12:18:33.037]: Error: [CUDA @ 0x74aeb00cd040] Cannot load libcuda.so.1
+[2026-12-19 12:18:33.037]: Error: [CUDA @ 0x74aeb00cd040] Could not dynamically load CUDA
+[2026-12-19 12:18:33.037]: Error: Failed to create a CUDA device: Operation not permitted
+[2026-12-19 12:18:33.037]: Info: Encoder [nvenc] failed
+[2026-12-19 12:18:33.039]: Info: Trying encoder [vulkan]
+[2026-12-19 12:18:33.039]: Error: Failed to gain CAP_SYS_ADMIN
+[2026-12-19 12:18:33.039]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-19 12:18:33.039]: Info: Screencasting with Wayland's protocol
+[2026-12-19 12:18:33.039]: Error: [wlgrab] Could not initialize display with the given hw device type.
+[2026-12-19 12:18:33.239]: Error: Failed to gain CAP_SYS_ADMIN
+[2026-12-19 12:18:33.239]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-19 12:18:33.239]: Info: Screencasting with Wayland's protocol
+[2026-12-19 12:18:33.239]: Error: [wlgrab] Could not initialize display with the given hw device type.
+[2026-12-19 12:18:33.439]: Info: Encoder [vulkan] failed
+[2026-12-19 12:18:33.439]: Info: Trying encoder [vaapi]
+[2026-12-19 12:18:33.439]: Error: Failed to gain CAP_SYS_ADMIN
+[2026-12-19 12:18:33.439]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-19 12:18:33.439]: Info: Screencasting with Wayland's protocol
+[2026-12-19 12:18:33.439]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-12-19 12:18:33.439]: Info: [wayland] Found display [wayland-0]
+[2026-12-19 12:18:33.439]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
+[2026-12-19 12:18:33.439]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
+[2026-12-19 12:18:33.439]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
+[2026-12-19 12:18:33.439]: Info: [wayland] Found interface: wl_output(59) version 4
+[2026-12-19 12:18:33.439]: Info: [wayland] Found interface: wl_output(60) version 4
+[2026-12-19 12:18:33.440]: Info: [wayland] Resolution: 2560x1440
+[2026-12-19 12:18:33.440]: Info: [wayland] Resolution: 1920x1080
+[2026-12-19 12:18:33.440]: Info: [wayland] Name: DP-1
+[2026-12-19 12:18:33.440]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 12:18:33.440]: Info: [wayland] Offset: 0x0
+[2026-12-19 12:18:33.440]: Info: [wayland] Logical size: 2560x1440
+[2026-12-19 12:18:33.440]: Info: [wayland] Name: HDMI-A-2
+[2026-12-19 12:18:33.440]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 12:18:33.440]: Info: [wayland] Offset: 2560x360
+[2026-12-19 12:18:33.440]: Info: [wayland] Logical size: 1920x1080
+[2026-12-19 12:18:33.440]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
+[2026-12-19 12:18:33.440]: Info: Creating encoder [h264_vaapi]
+[2026-12-19 12:18:33.440]: Info: Color coding: SDR (Rec. 601)
+[2026-12-19 12:18:33.440]: Info: Color depth: 8-bit
+[2026-12-19 12:18:33.440]: Info: Color range: JPEG
+[2026-12-19 12:18:33.456]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
+[2026-12-19 12:18:33.463]: Info: vaapi vendor: Mesa Gallium driver 26.3.2 for AMD Radeon RX 9060 XT (radeonsi, gfx1200, ACO, DRM 3.64, 7.3.8)
+[2026-12-19 12:18:33.463]: Info: Streaming bitrate is 1000000
+[2026-12-19 12:18:33.463]: Info: Using normal encoding mode
+[2026-12-19 12:18:33.463]: Info: [VAAPI] Quality level set to 0 (fastest level: 32)
+[2026-12-19 12:18:33.463]: Info: [VAAPI] Using CBR rate control with standard VBV size
+[2026-12-19 12:18:33.483]: Info: Creating encoder [hevc_vaapi]
+[2026-12-19 12:18:33.483]: Info: Color coding: SDR (Rec. 601)
+[2026-12-19 12:18:33.483]: Info: Color depth: 8-bit
+[2026-12-19 12:18:33.483]: Info: Color range: JPEG
+[2026-12-19 12:18:33.490]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
+[2026-12-19 12:18:33.494]: Info: vaapi vendor: Mesa Gallium driver 26.3.2 for AMD Radeon RX 9060 XT (radeonsi, gfx1200, ACO, DRM 3.64, 7.3.8)
+[2026-12-19 12:18:33.494]: Info: Streaming bitrate is 1000000
+[2026-12-19 12:18:33.494]: Info: Using normal encoding mode
+[2026-12-19 12:18:33.494]: Info: [VAAPI] Quality level set to 0 (fastest level: 32)
+[2026-12-19 12:18:33.494]: Info: [VAAPI] Using CBR rate control with standard VBV size
+[2026-12-19 12:18:33.506]: Info: Creating encoder [av1_vaapi]
+[2026-12-19 12:18:33.506]: Info: Color coding: SDR (Rec. 601)
+[2026-12-19 12:18:33.506]: Info: Color depth: 8-bit
+[2026-12-19 12:18:33.506]: Info: Color range: JPEG
+[2026-12-19 12:18:33.513]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
+[2026-12-19 12:18:33.516]: Info: vaapi vendor: Mesa Gallium driver 26.3.2 for AMD Radeon RX 9060 XT (radeonsi, gfx1200, ACO, DRM 3.64, 7.3.8)
+[2026-12-19 12:18:33.517]: Info: Streaming bitrate is 1000000
+[2026-12-19 12:18:33.517]: Info: Using normal encoding mode
+[2026-12-19 12:18:33.517]: Info: [VAAPI] Quality level set to 0 (fastest level: 32)
+[2026-12-19 12:18:33.517]: Info: [VAAPI] Using VBR rate control with single frame VBV size (whitelist override)
+[2026-12-19 12:18:33.517]: Warning: [av1_vaapi @ 0x74aeb006bb40] Multiple slices were requested but this codec does not support controlling slices.
+[2026-12-19 12:18:33.528]: Error: Failed to gain CAP_SYS_ADMIN
+[2026-12-19 12:18:33.528]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-19 12:18:33.528]: Info: Screencasting with Wayland's protocol
+[2026-12-19 12:18:33.528]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-12-19 12:18:33.528]: Info: [wayland] Found display [wayland-0]
+[2026-12-19 12:18:33.528]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
+[2026-12-19 12:18:33.528]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
+[2026-12-19 12:18:33.528]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
+[2026-12-19 12:18:33.528]: Info: [wayland] Found interface: wl_output(59) version 4
+[2026-12-19 12:18:33.528]: Info: [wayland] Found interface: wl_output(60) version 4
+[2026-12-19 12:18:33.528]: Info: [wayland] Resolution: 2560x1440
+[2026-12-19 12:18:33.528]: Info: [wayland] Resolution: 1920x1080
+[2026-12-19 12:18:33.528]: Info: [wayland] Name: DP-1
+[2026-12-19 12:18:33.528]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 12:18:33.528]: Info: [wayland] Offset: 0x0
+[2026-12-19 12:18:33.528]: Info: [wayland] Logical size: 2560x1440
+[2026-12-19 12:18:33.528]: Info: [wayland] Name: HDMI-A-2
+[2026-12-19 12:18:33.528]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 12:18:33.528]: Info: [wayland] Offset: 2560x360
+[2026-12-19 12:18:33.528]: Info: [wayland] Logical size: 1920x1080
+[2026-12-19 12:18:33.528]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
+[2026-12-19 12:18:33.528]: Error: Failed to gain CAP_SYS_ADMIN
+[2026-12-19 12:18:33.528]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-19 12:18:33.528]: Info: Screencasting with Wayland's protocol
+[2026-12-19 12:18:33.528]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-12-19 12:18:33.528]: Info: [wayland] Found display [wayland-0]
+[2026-12-19 12:18:33.528]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
+[2026-12-19 12:18:33.528]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
+[2026-12-19 12:18:33.528]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
+[2026-12-19 12:18:33.528]: Info: [wayland] Found interface: wl_output(59) version 4
+[2026-12-19 12:18:33.528]: Info: [wayland] Found interface: wl_output(60) version 4
+[2026-12-19 12:18:33.529]: Info: [wayland] Resolution: 2560x1440
+[2026-12-19 12:18:33.529]: Info: [wayland] Resolution: 1920x1080
+[2026-12-19 12:18:33.529]: Info: [wayland] Name: DP-1
+[2026-12-19 12:18:33.529]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 12:18:33.529]: Info: [wayland] Offset: 0x0
+[2026-12-19 12:18:33.529]: Info: [wayland] Logical size: 2560x1440
+[2026-12-19 12:18:33.529]: Info: [wayland] Name: HDMI-A-2
+[2026-12-19 12:18:33.529]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 12:18:33.529]: Info: [wayland] Offset: 2560x360
+[2026-12-19 12:18:33.529]: Info: [wayland] Logical size: 1920x1080
+[2026-12-19 12:18:33.529]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
+[2026-12-19 12:18:33.529]: Error: Failed to gain CAP_SYS_ADMIN
+[2026-12-19 12:18:33.529]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-19 12:18:33.529]: Info: Screencasting with Wayland's protocol
+[2026-12-19 12:18:33.529]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-12-19 12:18:33.529]: Info: [wayland] Found display [wayland-0]
+[2026-12-19 12:18:33.529]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
+[2026-12-19 12:18:33.529]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
+[2026-12-19 12:18:33.529]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
+[2026-12-19 12:18:33.529]: Info: [wayland] Found interface: wl_output(59) version 4
+[2026-12-19 12:18:33.529]: Info: [wayland] Found interface: wl_output(60) version 4
+[2026-12-19 12:18:33.529]: Info: [wayland] Resolution: 2560x1440
+[2026-12-19 12:18:33.529]: Info: [wayland] Resolution: 1920x1080
+[2026-12-19 12:18:33.529]: Info: [wayland] Name: DP-1
+[2026-12-19 12:18:33.529]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 12:18:33.529]: Info: [wayland] Offset: 0x0
+[2026-12-19 12:18:33.529]: Info: [wayland] Logical size: 2560x1440
+[2026-12-19 12:18:33.529]: Info: [wayland] Name: HDMI-A-2
+[2026-12-19 12:18:33.529]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 12:18:33.529]: Info: [wayland] Offset: 2560x360
+[2026-12-19 12:18:33.529]: Info: [wayland] Logical size: 1920x1080
+[2026-12-19 12:18:33.529]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
+[2026-12-19 12:18:33.529]: Info: Creating encoder [hevc_vaapi]
+[2026-12-19 12:18:33.529]: Info: Color coding: SDR (Rec. 709)
+[2026-12-19 12:18:33.529]: Info: Color depth: 10-bit
+[2026-12-19 12:18:33.529]: Info: Color range: JPEG
+[2026-12-19 12:18:33.538]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
+[2026-12-19 12:18:33.542]: Info: vaapi vendor: Mesa Gallium driver 26.3.2 for AMD Radeon RX 9060 XT (radeonsi, gfx1200, ACO, DRM 3.64, 7.3.8)
+[2026-12-19 12:18:33.543]: Info: Streaming bitrate is 1000000
+[2026-12-19 12:18:33.543]: Info: Using normal encoding mode
+[2026-12-19 12:18:33.543]: Info: [VAAPI] Quality level set to 0 (fastest level: 32)
+[2026-12-19 12:18:33.543]: Info: [VAAPI] Using CBR rate control with standard VBV size
+[2026-12-19 12:18:33.556]: Error: Failed to gain CAP_SYS_ADMIN
+[2026-12-19 12:18:33.556]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-19 12:18:33.556]: Info: Screencasting with Wayland's protocol
+[2026-12-19 12:18:33.556]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-12-19 12:18:33.556]: Info: [wayland] Found display [wayland-0]
+[2026-12-19 12:18:33.556]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
+[2026-12-19 12:18:33.556]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
+[2026-12-19 12:18:33.556]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
+[2026-12-19 12:18:33.556]: Info: [wayland] Found interface: wl_output(59) version 4
+[2026-12-19 12:18:33.556]: Info: [wayland] Found interface: wl_output(60) version 4
+[2026-12-19 12:18:33.557]: Info: [wayland] Resolution: 2560x1440
+[2026-12-19 12:18:33.557]: Info: [wayland] Resolution: 1920x1080
+[2026-12-19 12:18:33.557]: Info: [wayland] Name: DP-1
+[2026-12-19 12:18:33.557]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 12:18:33.557]: Info: [wayland] Offset: 0x0
+[2026-12-19 12:18:33.557]: Info: [wayland] Logical size: 2560x1440
+[2026-12-19 12:18:33.557]: Info: [wayland] Name: HDMI-A-2
+[2026-12-19 12:18:33.557]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 12:18:33.557]: Info: [wayland] Offset: 2560x360
+[2026-12-19 12:18:33.557]: Info: [wayland] Logical size: 1920x1080
+[2026-12-19 12:18:33.557]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
+[2026-12-19 12:18:33.557]: Error: Failed to gain CAP_SYS_ADMIN
+[2026-12-19 12:18:33.557]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-19 12:18:33.557]: Info: Screencasting with Wayland's protocol
+[2026-12-19 12:18:33.557]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-12-19 12:18:33.557]: Info: [wayland] Found display [wayland-0]
+[2026-12-19 12:18:33.557]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
+[2026-12-19 12:18:33.557]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
+[2026-12-19 12:18:33.557]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
+[2026-12-19 12:18:33.557]: Info: [wayland] Found interface: wl_output(59) version 4
+[2026-12-19 12:18:33.557]: Info: [wayland] Found interface: wl_output(60) version 4
+[2026-12-19 12:18:33.557]: Info: [wayland] Resolution: 2560x1440
+[2026-12-19 12:18:33.557]: Info: [wayland] Resolution: 1920x1080
+[2026-12-19 12:18:33.557]: Info: [wayland] Name: DP-1
+[2026-12-19 12:18:33.557]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 12:18:33.557]: Info: [wayland] Offset: 0x0
+[2026-12-19 12:18:33.557]: Info: [wayland] Logical size: 2560x1440
+[2026-12-19 12:18:33.557]: Info: [wayland] Name: HDMI-A-2
+[2026-12-19 12:18:33.557]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 12:18:33.557]: Info: [wayland] Offset: 2560x360
+[2026-12-19 12:18:33.557]: Info: [wayland] Logical size: 1920x1080
+[2026-12-19 12:18:33.557]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
+[2026-12-19 12:18:33.557]: Error: Failed to gain CAP_SYS_ADMIN
+[2026-12-19 12:18:33.557]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-19 12:18:33.557]: Info: Screencasting with Wayland's protocol
+[2026-12-19 12:18:33.557]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-12-19 12:18:33.557]: Info: [wayland] Found display [wayland-0]
+[2026-12-19 12:18:33.557]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
+[2026-12-19 12:18:33.557]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
+[2026-12-19 12:18:33.557]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
+[2026-12-19 12:18:33.557]: Info: [wayland] Found interface: wl_output(59) version 4
+[2026-12-19 12:18:33.557]: Info: [wayland] Found interface: wl_output(60) version 4
+[2026-12-19 12:18:33.557]: Info: [wayland] Resolution: 2560x1440
+[2026-12-19 12:18:33.557]: Info: [wayland] Resolution: 1920x1080
+[2026-12-19 12:18:33.557]: Info: [wayland] Name: DP-1
+[2026-12-19 12:18:33.557]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 12:18:33.557]: Info: [wayland] Offset: 0x0
+[2026-12-19 12:18:33.557]: Info: [wayland] Logical size: 2560x1440
+[2026-12-19 12:18:33.557]: Info: [wayland] Name: HDMI-A-2
+[2026-12-19 12:18:33.557]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 12:18:33.557]: Info: [wayland] Offset: 2560x360
+[2026-12-19 12:18:33.557]: Info: [wayland] Logical size: 1920x1080
+[2026-12-19 12:18:33.557]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
+[2026-12-19 12:18:33.557]: Info: Creating encoder [av1_vaapi]
+[2026-12-19 12:18:33.557]: Info: Color coding: SDR (Rec. 709)
+[2026-12-19 12:18:33.557]: Info: Color depth: 10-bit
+[2026-12-19 12:18:33.557]: Info: Color range: JPEG
+[2026-12-19 12:18:33.564]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
+[2026-12-19 12:18:33.569]: Info: vaapi vendor: Mesa Gallium driver 26.3.2 for AMD Radeon RX 9060 XT (radeonsi, gfx1200, ACO, DRM 3.64, 7.3.8)
+[2026-12-19 12:18:33.569]: Info: Streaming bitrate is 1000000
+[2026-12-19 12:18:33.569]: Info: Using normal encoding mode
+[2026-12-19 12:18:33.569]: Info: [VAAPI] Quality level set to 0 (fastest level: 32)
+[2026-12-19 12:18:33.569]: Info: [VAAPI] Using VBR rate control with single frame VBV size (whitelist override)
+[2026-12-19 12:18:33.569]: Warning: [av1_vaapi @ 0x74aeb00378c0] Multiple slices were requested but this codec does not support controlling slices.
+[2026-12-19 12:18:33.578]: Error: Failed to gain CAP_SYS_ADMIN
+[2026-12-19 12:18:33.578]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-19 12:18:33.578]: Info: Screencasting with Wayland's protocol
+[2026-12-19 12:18:33.578]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-12-19 12:18:33.578]: Info: [wayland] Found display [wayland-0]
+[2026-12-19 12:18:33.578]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
+[2026-12-19 12:18:33.578]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
+[2026-12-19 12:18:33.578]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
+[2026-12-19 12:18:33.578]: Info: [wayland] Found interface: wl_output(59) version 4
+[2026-12-19 12:18:33.578]: Info: [wayland] Found interface: wl_output(60) version 4
+[2026-12-19 12:18:33.578]: Info: [wayland] Resolution: 2560x1440
+[2026-12-19 12:18:33.578]: Info: [wayland] Resolution: 1920x1080
+[2026-12-19 12:18:33.578]: Info: [wayland] Name: DP-1
+[2026-12-19 12:18:33.578]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 12:18:33.578]: Info: [wayland] Offset: 0x0
+[2026-12-19 12:18:33.578]: Info: [wayland] Logical size: 2560x1440
+[2026-12-19 12:18:33.578]: Info: [wayland] Name: HDMI-A-2
+[2026-12-19 12:18:33.578]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 12:18:33.578]: Info: [wayland] Offset: 2560x360
+[2026-12-19 12:18:33.578]: Info: [wayland] Logical size: 1920x1080
+[2026-12-19 12:18:33.578]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
+[2026-12-19 12:18:33.578]: Info: 
+[2026-12-19 12:18:33.578]: Info: // Ignore any errors mentioned above, they are not relevant. //
+[2026-12-19 12:18:33.578]: Info: 
+[2026-12-19 12:18:33.578]: Info: Found H.264 encoder: h264_vaapi [vaapi]
+[2026-12-19 12:18:33.578]: Info: Found HEVC encoder: hevc_vaapi [vaapi]
+[2026-12-19 12:18:33.578]: Info: Found AV1 encoder: av1_vaapi [vaapi]
+[2026-12-19 12:18:33.578]: Info: Executing [Desktop]
+[2026-12-19 12:18:33.634]: Info: New streaming session started [active sessions: 1]
+[2026-12-19 12:18:33.658]: Info: CLIENT CONNECTED
+[2026-12-19 12:18:33.662]: Info: [wayland] Found display [wayland-0]
+[2026-12-19 12:18:33.667]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
+[2026-12-19 12:18:33.667]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
+[2026-12-19 12:18:33.667]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
+[2026-12-19 12:18:33.667]: Info: [wayland] Found interface: wl_output(59) version 4
+[2026-12-19 12:18:33.667]: Info: [wayland] Found interface: wl_output(60) version 4
+[2026-12-19 12:18:33.667]: Info: [wayland] Resolution: 2560x1440
+[2026-12-19 12:18:33.667]: Info: [wayland] Resolution: 1920x1080
+[2026-12-19 12:18:33.667]: Info: [wayland] Name: DP-1
+[2026-12-19 12:18:33.667]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 12:18:33.667]: Info: [wayland] Offset: 0x0
+[2026-12-19 12:18:33.667]: Info: [wayland] Logical size: 2560x1440
+[2026-12-19 12:18:33.667]: Info: [wayland] Name: HDMI-A-2
+[2026-12-19 12:18:33.667]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 12:18:33.667]: Info: [wayland] Offset: 2560x360
+[2026-12-19 12:18:33.667]: Info: [wayland] Logical size: 1920x1080
+[2026-12-19 12:18:33.667]: Info: [wlgrab] -------- Start of Wayland monitor list --------
+[2026-12-19 12:18:33.667]: Info: [wlgrab] Monitor 0 is DP-1: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 12:18:33.667]: Info: [wlgrab] Monitor 1 is HDMI-A-2: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 12:18:33.667]: Info: [wlgrab] --------- End of Wayland monitor list ---------
+[2026-12-19 12:18:33.667]: Error: Failed to gain CAP_SYS_ADMIN
+[2026-12-19 12:18:33.667]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-19 12:18:33.667]: Info: Screencasting with Wayland's protocol
+[2026-12-19 12:18:33.667]: Info: [wlgrab] Requested frame rate [165fps]
+[2026-12-19 12:18:33.667]: Info: [wayland] Found display [wayland-0]
+[2026-12-19 12:18:33.668]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
+[2026-12-19 12:18:33.668]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
+[2026-12-19 12:18:33.668]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
+[2026-12-19 12:18:33.668]: Info: [wayland] Found interface: wl_output(59) version 4
+[2026-12-19 12:18:33.668]: Info: [wayland] Found interface: wl_output(60) version 4
+[2026-12-19 12:18:33.668]: Info: [wayland] Resolution: 2560x1440
+[2026-12-19 12:18:33.668]: Info: [wayland] Resolution: 1920x1080
+[2026-12-19 12:18:33.668]: Info: [wayland] Name: DP-1
+[2026-12-19 12:18:33.668]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 12:18:33.668]: Info: [wayland] Offset: 0x0
+[2026-12-19 12:18:33.668]: Info: [wayland] Logical size: 2560x1440
+[2026-12-19 12:18:33.668]: Info: [wayland] Name: HDMI-A-2
+[2026-12-19 12:18:33.668]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 12:18:33.668]: Info: [wayland] Offset: 2560x360
+[2026-12-19 12:18:33.668]: Info: [wayland] Logical size: 1920x1080
+[2026-12-19 12:18:33.668]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
+[2026-12-19 12:18:33.668]: Info: Creating encoder [hevc_vaapi]
+[2026-12-19 12:18:33.668]: Info: Color coding: SDR (Rec. 601)
+[2026-12-19 12:18:33.668]: Info: Color depth: 8-bit
+[2026-12-19 12:18:33.668]: Info: Color range: MPEG
+[2026-12-19 12:18:33.679]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
+[2026-12-19 12:18:33.684]: Info: vaapi vendor: Mesa Gallium driver 26.3.2 for AMD Radeon RX 9060 XT (radeonsi, gfx1200, ACO, DRM 3.64, 7.3.8)
+[2026-12-19 12:18:33.684]: Info: Streaming bitrate is 29388000
+[2026-12-19 12:18:33.684]: Info: Using normal encoding mode
+[2026-12-19 12:18:33.684]: Info: [VAAPI] Quality level set to 0 (fastest level: 32)
+[2026-12-19 12:18:33.684]: Info: [VAAPI] Using CBR rate control with standard VBV size
+[2026-12-19 12:18:33.690]: Info: Minimum FPS target set to ~82fps (12.1951ms)
+[2026-12-19 12:18:33.882]: Info: Gamepad will be Xbox Series controller (default)
+[2026-12-19 12:18:33.882]: Info: Gamepad 0 will be Sunshine (libvirtualhid) X-Box Series Controller
+[2026-12-19 12:18:34.132]: Info: Setting default sink to: [sink-sunshine-stereo]
+[2026-12-19 12:18:34.132]: Info: Found default monitor by name: sink-sunshine-stereo.monitor
+[2026-12-19 12:18:34.182]: Info: Opus initialized: 48 kHz, 2 channels, 512 kbps (total), LOWDELAY
+[2026-12-19 12:40:54.818]: Info: CLIENT DISCONNECTED
+[2026-12-19 12:40:54.826]: Info: Setting default sink to: [alsa_output.pci-0000_00_1f.3.analog-stereo]
+[2026-12-19 12:41:07.466]: Info: Display device configuration is disabled. Reverting any active display device configuration.
+[2026-12-19 12:41:07.467]: Info: Executing: [faugus-launcher] in ["/run/current-system/sw/bin"]
+[2026-12-19 12:41:07.528]: Info: New streaming session started [active sessions: 1]
+[2026-12-19 12:41:07.558]: Info: CLIENT CONNECTED
+[2026-12-19 12:41:07.560]: Info: [wayland] Found display [wayland-0]
+[2026-12-19 12:41:07.560]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
+[2026-12-19 12:41:07.560]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
+[2026-12-19 12:41:07.560]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
+[2026-12-19 12:41:07.560]: Info: [wayland] Found interface: wl_output(59) version 4
+[2026-12-19 12:41:07.560]: Info: [wayland] Found interface: wl_output(60) version 4
+[2026-12-19 12:41:07.561]: Info: [wayland] Resolution: 2560x1440
+[2026-12-19 12:41:07.561]: Info: [wayland] Resolution: 1920x1080
+[2026-12-19 12:41:07.561]: Info: [wayland] Name: DP-1
+[2026-12-19 12:41:07.561]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 12:41:07.561]: Info: [wayland] Offset: 0x0
+[2026-12-19 12:41:07.561]: Info: [wayland] Logical size: 2560x1440
+[2026-12-19 12:41:07.561]: Info: [wayland] Name: HDMI-A-2
+[2026-12-19 12:41:07.561]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 12:41:07.561]: Info: [wayland] Offset: 2560x360
+[2026-12-19 12:41:07.561]: Info: [wayland] Logical size: 1920x1080
+[2026-12-19 12:41:07.561]: Info: [wlgrab] -------- Start of Wayland monitor list --------
+[2026-12-19 12:41:07.561]: Info: [wlgrab] Monitor 0 is DP-1: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 12:41:07.561]: Info: [wlgrab] Monitor 1 is HDMI-A-2: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 12:41:07.561]: Info: [wlgrab] --------- End of Wayland monitor list ---------
+[2026-12-19 12:41:07.561]: Error: Failed to gain CAP_SYS_ADMIN
+[2026-12-19 12:41:07.561]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-19 12:41:07.561]: Info: Screencasting with Wayland's protocol
+[2026-12-19 12:41:07.561]: Info: [wlgrab] Requested frame rate [165fps]
+[2026-12-19 12:41:07.561]: Info: [wayland] Found display [wayland-0]
+[2026-12-19 12:41:07.561]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(3) version 4
+[2026-12-19 12:41:07.561]: Info: [wayland] Found interface: zxdg_output_manager_v1(19) version 3
+[2026-12-19 12:41:07.561]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(46) version 3
+[2026-12-19 12:41:07.561]: Info: [wayland] Found interface: wl_output(59) version 4
+[2026-12-19 12:41:07.561]: Info: [wayland] Found interface: wl_output(60) version 4
+[2026-12-19 12:41:07.561]: Info: [wayland] Resolution: 2560x1440
+[2026-12-19 12:41:07.561]: Info: [wayland] Resolution: 1920x1080
+[2026-12-19 12:41:07.561]: Info: [wayland] Name: DP-1
+[2026-12-19 12:41:07.561]: Info: [wayland] Found monitor: Microstep MSI MAG272CQR 0x30303152 (DP-1)
+[2026-12-19 12:41:07.561]: Info: [wayland] Offset: 0x0
+[2026-12-19 12:41:07.561]: Info: [wayland] Logical size: 2560x1440
+[2026-12-19 12:41:07.561]: Info: [wayland] Name: HDMI-A-2
+[2026-12-19 12:41:07.561]: Info: [wayland] Found monitor: HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)
+[2026-12-19 12:41:07.561]: Info: [wayland] Offset: 2560x360
+[2026-12-19 12:41:07.561]: Info: [wayland] Logical size: 1920x1080
+[2026-12-19 12:41:07.561]: Info: [wlgrab] Selected monitor [HP Inc. HP 22w CNC8262JBJ (HDMI-A-2)] for streaming
+[2026-12-19 12:41:07.563]: Info: Creating encoder [hevc_vaapi]
+[2026-12-19 12:41:07.563]: Info: Color coding: SDR (Rec. 601)
+[2026-12-19 12:41:07.563]: Info: Color depth: 8-bit
+[2026-12-19 12:41:07.563]: Info: Color range: MPEG
+[2026-12-19 12:41:07.570]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
+[2026-12-19 12:41:07.573]: Info: vaapi vendor: Mesa Gallium driver 26.3.2 for AMD Radeon RX 9060 XT (radeonsi, gfx1200, ACO, DRM 3.64, 7.3.8)
+[2026-12-19 12:41:07.573]: Info: Streaming bitrate is 29388000
+[2026-12-19 12:41:07.573]: Info: Using normal encoding mode
+[2026-12-19 12:41:07.573]: Info: [VAAPI] Quality level set to 0 (fastest level: 32)
+[2026-12-19 12:41:07.573]: Info: [VAAPI] Using CBR rate control with standard VBV size
+[2026-12-19 12:41:07.577]: Info: Minimum FPS target set to ~82fps (12.1951ms)
+[2026-12-19 12:41:07.743]: Info: Gamepad will be Xbox Series controller (default)
+[2026-12-19 12:41:07.743]: Info: Gamepad 0 will be Sunshine (libvirtualhid) X-Box Series Controller
+[2026-12-19 12:41:08.021]: Info: Setting default sink to: [sink-sunshine-stereo]
+[2026-12-19 12:41:08.021]: Info: Found default monitor by name: sink-sunshine-stereo.monitor
+[2026-12-19 12:41:08.046]: Info: Opus initialized: 48 kHz, 2 channels, 512 kbps (total), LOWDELAY
+[2026-12-19 12:41:19.634]: Info: CLIENT DISCONNECTED
+[2026-12-19 12:41:19.637]: Info: Setting default sink to: [alsa_output.pci-0000_00_1f.3.analog-stereo]
+[2026-12-19 12:41:22.560]: Info: Successfully requested the app to exit. Waiting up to 5 seconds for it to close.
+[2026-12-19 12:41:23.560]: Info: All app processes have successfully exited.
+[2026-12-19 20:55:33.675]: Info: Terminate handler called
+[2026-12-19 20:55:33.687]: Error: Client failure: Daemon connection failed
+[2026-12-19 20:55:33.690]: Info: Main loop has exited

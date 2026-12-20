@@ -8,11 +8,9 @@ input_path = "/home/ozgur/.local/share/Steam/millennium/themes/simple-dark-fork/
 output_path = "/home/ozgur/.local/share/Steam/millennium/themes/simple-dark-fork/colors.css"
 enabled = true
 
-# ~/.config/noctalia/config.toml
-[theme.templates.user.nordend]
-input_path  = "templates/nordend"
-output_path = "~/.config/nordend/colors.toml"
-
+[theme.templates.user.hue_sync]
+input_path = "~/.config/noctalia/templates/Hue/hue-color.txt"
+output_path = "~/.config/hue-sync/hue-color.txt"
 
 # User-defined templates
 # Add your custom templates below
