@@ -9,6 +9,7 @@
   imports = [
     inputs.nixcord.homeModules.nixcord
     inputs.wayland-scrollbar.homeManagerModules.default
+    ./dotfiles.nix
   ];
 
   # This value determines the Home Manager release that your configuration is
