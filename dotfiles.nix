@@ -6,7 +6,6 @@ let
     "noctalia"
     "sonora"
     "sunshine"
-    "systemd"
     "umbriel"
     "xdg-desktop-portal"
     "zed"
