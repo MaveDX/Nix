@@ -1,8 +1,0 @@
-[Unit]
-Description=Watch Noctalia color output for Hue sync
-
-[Path]
-PathChanged=%h/.config/noctalia/hue-color.txt
-
-[Install]
-WantedBy=default.target
